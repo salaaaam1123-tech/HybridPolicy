@@ -1,7 +1,7 @@
-# When System-Prompt Policies Fade
+# Rules in the State, Text in the Attention
 
 Code, data and per-item results for the paper
-**"When System-Prompt Policies Fade: Rule Persistence and Prompt Protection in Hybrid Language Models"** (under review).
+**"Rules in the State, Text in the Attention: Policy Persistence and Prompt Protection in Hybrid Language Models"** (under review).
 
 Hybrid language models such as Granite-4.0-H, Nemotron-H, Falcon-H1 and Qwen3.5 replace most attention layers with recurrent layers (Mamba2 or Gated DeltaNet). A system prompt can therefore reach later tokens through two routes: the few remaining attention layers, or the recurrent state. This repository contains three things:
 
