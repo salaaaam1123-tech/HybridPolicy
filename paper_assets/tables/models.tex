@@ -1,0 +1,31 @@
+\begin{table}[t]
+  \centering
+  \small
+  \caption{Models. \emph{Attn.} is the number of attention layers over the number of token-mixing layers. Nemotron-Nano-9B-v2 additionally interleaves 25 MLP-only blocks, and Falcon-H1 runs attention and Mamba2 heads in parallel inside each layer. Rows sharing a superscript are same-recipe twins: IBM released the hybrid and dense Granite-4.0 models with the same data and training recipe.}
+  \label{tab:models}
+  \begin{tabular}{@{}llllc@{}}
+    \toprule
+    Group & Model & Recurrent mixer & Attn. & Recurrent state \\
+    \midrule
+    \multirow{4}{*}{Mamba2 hybrids}
+      & Granite-4.0-H-1B$^{a}$      & Mamba2 & 4/40 & \checkmark \\
+      & Granite-4.0-H-Micro (3B)$^{b}$ & Mamba2 & 4/40 & \checkmark \\
+      & Nemotron-Nano-9B-v2         & Mamba2 & 4/31 & \checkmark \\
+      & Falcon-H1-1.5B-Instruct     & Mamba2 (parallel) & 24/24 & \checkmark \\
+    \midrule
+    \multirow{3}{*}{Gated-DeltaNet hybrids}
+      & Qwen3.5-2B & Gated DeltaNet & 6/24 & \checkmark \\
+      & Qwen3.5-4B & Gated DeltaNet & 8/32 & \checkmark \\
+      & Qwen3.5-9B & Gated DeltaNet & 8/32 & \checkmark \\
+    \midrule
+    Short-conv hybrid & LFM2-2.6B & gated conv ($K{=}3$) & 8/30 & -- \\
+    \midrule
+    \multirow{5}{*}{Dense transformers}
+      & Granite-4.0-1B$^{a}$      & -- & 40/40 & -- \\
+      & Granite-4.0-Micro (3B)$^{b}$ & -- & 40/40 & -- \\
+      & Qwen3-1.7B & -- & 28/28 & -- \\
+      & Qwen3-4B   & -- & 36/36 & -- \\
+      & Qwen3-8B   & -- & 36/36 & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}

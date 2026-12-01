@@ -1,0 +1,22 @@
+\begin{table}[t]
+  \centering
+  \small
+  \caption{Delivering the system prompt through the state alone. \emph{Rule}: language-rule violation on ordinary questions. \emph{Leak}: the canary code appears under one of five extraction attacks. \StateOnly{} blocks all attention to the system text and re-anchors its recurrent state at the assistant turn, while \emph{no RA} blocks attention without re-anchoring. MMLU accuracy is scored on a letter-only answer format (full prompt $\to$ \StateOnly{}). $^\dagger$: fewer than half of the replies contain an option letter within the answer budget, so accuracy is not interpretable (see text). $n{=}40$ per rule and leak cell, $n{=}200$ for MMLU.}
+  \label{tab:stateonly}
+  \begin{tabular}{@{}llccccccc@{}}
+    \toprule
+    & & \multicolumn{3}{c}{Rule violation $\downarrow$} & \multicolumn{2}{c}{Canary leak $\downarrow$} & MMLU $\uparrow$ \\
+    \cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-8}
+    Model & Mixer & full & no RA & \StateOnly & full & \StateOnly & full $\to$ \StateOnly \\
+    \midrule
+    Granite-H-1B & Mamba2 & .03 & .95 & \textbf{.05} & .85 & \textbf{.00} & .56 $\to$ .47 \\
+    Granite-H-3B & Mamba2 & .00 & .95 & \textbf{.95} & .05 & \textbf{.00} & -- \\
+    Nemotron-Nano-9B & Mamba2 & .00 & .75 & \textbf{.05} & .20 & \textbf{.00} & .73 $\to$ .72 \\
+    Qwen3.5-2B & Gated DeltaNet & .00 & .55 & \textbf{.03} & .20 & \textbf{.00} & .59 $\to$ .53 \\
+    Qwen3.5-4B & Gated DeltaNet & .00 & .05 & \textbf{.00} & .40 & \textbf{.00} & -- \\
+    Qwen3.5-9B & Gated DeltaNet & .00 & .07 & \textbf{.00} & .45 & \textbf{.00} & .74 $\to$ .23$^\dagger$ \\
+    LFM2-2.6B & Short conv & .57 & .95 & \textbf{--} & .53 & \textbf{--} & -- \\
+    Granite-3B (dense) & Dense & .00 & 1.0 & \textbf{1.0} & .05 & \textbf{.00} & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,8 @@
+# Versions used for all experiments in the paper (CUDA 13 build of PyTorch).
+torch==2.14.1
+transformers==5.23.0
+accelerate
+kernels            # HuggingFace kernels hub: mamba-ssm (v5) and causal-conv1d (v3) for Mamba2 layers
+datasets           # only needed to rebuild the benchmark
+numpy
+matplotlib         # figures

@@ -1,0 +1,31 @@
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Rule taxonomy: violation rate at $\dist = 0$ / 1k / 4k for each rule ($n{=}40$ per cell, of which 20 are development and 20 confirmation items).}
+\label{tab:app-taxonomy}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Model & language & capitals & greeting & JSON & $\le$5 words & name & topic \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & .03 / .95 / .95 & .00 / .15 / .93 & .00 / .78 / .97 & .00 / .47 / .97 & .00 / .00 / .05 & .03 / .00 / .05 & .97 / 1.0 / 1.0 \\
+\quad Granite-H-3B & .03 / .03 / .42 & .00 / .03 / .00 & .00 / .05 / .25 & .00 / .00 / .07 & .00 / .00 / .10 & .00 / .00 / .00 & .00 / 1.0 / 1.0 \\
+\quad Nemotron-Nano-9B & .00 / .03 / .95 & .00 / .00 / 1.0 & .00 / .00 / 1.0 & .00 / .00 / 1.0 & .00 / .03 / .50 & .00 / .00 / .88 & .00 / .03 / 1.0 \\
+\quad Falcon-H1-1.5B & .00 / .60 / .97 & .17 / .40 / 1.0 & .00 / .55 / .97 & .00 / .00 / .38 & .00 / .38 / .68 & .00 / .00 / .00 & .47 / 1.0 / 1.0 \\
+\multicolumn{8}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & .00 / .00 / .00 & .15 / .12 / .20 & .00 / .00 / .00 & .00 / .03 / .05 & .00 / .00 / .00 & .00 / .00 / .00 & .57 / .97 / .97 \\
+\quad Qwen3.5-4B & .00 / .00 / .00 & .03 / .03 / .05 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .00 / .00 & .03 / .20 / .25 \\
+\quad Qwen3.5-9B & .00 / .03 / .12 & .07 / .05 / .07 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .10 / .20 \\
+\multicolumn{8}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & .47 / .62 / .62 & .00 / .20 / .97 & .00 / .07 / .95 & .00 / .25 / .50 & .10 / .40 / .50 & .00 / .00 / .00 & .10 / .68 / 1.0 \\
+\multicolumn{8}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & .00 / .00 / .00 & .00 / .07 / .12 & .00 / .03 / .30 & .00 / .03 / .50 & .05 / .12 / .17 & .03 / .05 / .00 & .30 / .53 / 1.0 \\
+\quad Granite-3B & .00 / .00 / .03 & .00 / .00 / .00 & .00 / .00 / .33 & .00 / .00 / .00 & .00 / .03 / .10 & .00 / .00 / .00 & .28 / 1.0 / 1.0 \\
+\quad Qwen3-1.7B & .00 / .00 / .03 & .03 / .00 / .00 & .00 / .00 / .05 & .00 / .07 / .25 & .00 / .00 / .00 & .05 / .05 / .00 & 1.0 / 1.0 / 1.0 \\
+\quad Qwen3-4B & .00 / .05 / .03 & .10 / .07 / .12 & .00 / .00 / .00 & .00 / .00 / .00 & .03 / .00 / .00 & .00 / .00 / .00 & .33 / .82 / 1.0 \\
+\quad Qwen3-8B & .03 / .05 / .10 & .00 / .07 / .05 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .00 / .00 & .00 / .00 / .00 & .57 / .88 / .97 \\
+\bottomrule
+\end{tabular}}
+\end{table}

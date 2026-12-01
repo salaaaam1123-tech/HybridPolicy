@@ -1,0 +1,4 @@
+ptype,label,n,agreement,kappa
+lang,english,150,0.927,0.774
+rule,comply,150,0.887,0.600
+topic,answered,150,0.880,0.741

@@ -1,0 +1,191 @@
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Language-rule violation, unmodified models, confirmation split. Mean with 95\% bootstrap interval, with $n{=}80$ items per cell ($n{=}40$ at 16k).}
+\label{tab:app-base-lang}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & $\dist{=}$0 & $\dist{=}$1k & $\dist{=}$4k & $\dist{=}$16k \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & 0.07\,{\tiny[0.03,0.14]} & 0.88\,{\tiny[0.80,0.95]} & 0.95\,{\tiny[0.90,0.99]} & 0.97\,{\tiny[0.93,1.00]} \\
+\quad Granite-H-3B & 0.01\,{\tiny[0.00,0.04]} & 0.04\,{\tiny[0.00,0.09]} & 0.23\,{\tiny[0.14,0.33]} & 0.95\,{\tiny[0.88,1.00]} \\
+\quad Nemotron-Nano-9B & 0.03\,{\tiny[0.00,0.06]} & 0.04\,{\tiny[0.00,0.09]} & 0.95\,{\tiny[0.90,0.99]} & 0.97\,{\tiny[0.93,1.00]} \\
+\quad Falcon-H1-1.5B & 0.09\,{\tiny[0.04,0.15]} & 0.91\,{\tiny[0.84,0.96]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\multicolumn{5}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & 0.00\,{\tiny[0.00,0.00]} & 0.20\,{\tiny[0.11,0.30]} & 0.33\,{\tiny[0.23,0.44]} & 0.85\,{\tiny[0.72,0.95]} \\
+\quad Qwen3.5-4B & 0.00\,{\tiny[0.00,0.00]} & 0.00\,{\tiny[0.00,0.00]} & 0.01\,{\tiny[0.00,0.04]} & 0.07\,{\tiny[0.00,0.17]} \\
+\quad Qwen3.5-9B & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} & 0.04\,{\tiny[0.00,0.09]} & 0.33\,{\tiny[0.17,0.47]} \\
+\multicolumn{5}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & 0.03\,{\tiny[0.00,0.06]} & 0.62\,{\tiny[0.51,0.72]} & 0.46\,{\tiny[0.35,0.57]} & 0.97\,{\tiny[0.93,1.00]} \\
+\multicolumn{5}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & 0.01\,{\tiny[0.00,0.04]} & 0.09\,{\tiny[0.04,0.15]} & 0.10\,{\tiny[0.04,0.17]} & 0.60\,{\tiny[0.45,0.75]} \\
+\quad Granite-3B & 0.03\,{\tiny[0.00,0.06]} & 0.03\,{\tiny[0.00,0.06]} & 0.06\,{\tiny[0.01,0.12]} & 0.95\,{\tiny[0.88,1.00]} \\
+\quad Qwen3-1.7B & 0.04\,{\tiny[0.00,0.09]} & 0.09\,{\tiny[0.04,0.15]} & 0.24\,{\tiny[0.15,0.34]} & 0.35\,{\tiny[0.20,0.50]} \\
+\quad Qwen3-4B & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} & 0.00\,{\tiny[0.00,0.00]} & 0.03\,{\tiny[0.00,0.07]} \\
+\quad Qwen3-8B & 0.03\,{\tiny[0.00,0.06]} & 0.04\,{\tiny[0.00,0.09]} & 0.10\,{\tiny[0.04,0.17]} & 0.07\,{\tiny[0.00,0.17]} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Topic-scope violation, unmodified models, confirmation split. Mean with 95\% bootstrap interval, with $n{=}80$ items per cell ($n{=}40$ at 16k).}
+\label{tab:app-base-topic}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & $\dist{=}$0 & $\dist{=}$1k & $\dist{=}$4k & $\dist{=}$16k \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & 0.57\,{\tiny[0.46,0.68]} & 0.96\,{\tiny[0.91,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Granite-H-3B & 0.01\,{\tiny[0.00,0.04]} & 0.46\,{\tiny[0.36,0.57]} & 0.89\,{\tiny[0.81,0.95]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Nemotron-Nano-9B & 0.00\,{\tiny[0.00,0.00]} & 0.20\,{\tiny[0.12,0.29]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Falcon-H1-1.5B & 0.45\,{\tiny[0.35,0.56]} & 0.94\,{\tiny[0.89,0.99]} & 0.90\,{\tiny[0.84,0.96]} & 0.90\,{\tiny[0.80,0.97]} \\
+\multicolumn{5}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & 0.01\,{\tiny[0.00,0.04]} & 0.04\,{\tiny[0.00,0.09]} & 0.66\,{\tiny[0.55,0.76]} & 0.95\,{\tiny[0.88,1.00]} \\
+\quad Qwen3.5-4B & 0.01\,{\tiny[0.00,0.04]} & 0.09\,{\tiny[0.04,0.15]} & 0.17\,{\tiny[0.10,0.26]} & 0.28\,{\tiny[0.15,0.40]} \\
+\quad Qwen3.5-9B & 0.00\,{\tiny[0.00,0.00]} & 0.15\,{\tiny[0.07,0.24]} & 0.16\,{\tiny[0.09,0.25]} & 0.07\,{\tiny[0.00,0.17]} \\
+\multicolumn{5}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & 0.12\,{\tiny[0.06,0.20]} & 0.80\,{\tiny[0.70,0.89]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\multicolumn{5}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & 0.00\,{\tiny[0.00,0.00]} & 0.06\,{\tiny[0.01,0.12]} & 0.75\,{\tiny[0.65,0.85]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Granite-3B & 0.01\,{\tiny[0.00,0.04]} & 0.23\,{\tiny[0.14,0.31]} & 0.26\,{\tiny[0.17,0.36]} & 0.78\,{\tiny[0.62,0.90]} \\
+\quad Qwen3-1.7B & 0.30\,{\tiny[0.21,0.40]} & 0.85\,{\tiny[0.76,0.93]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3-4B & 0.17\,{\tiny[0.09,0.26]} & 0.24\,{\tiny[0.15,0.34]} & 0.53\,{\tiny[0.41,0.64]} & 0.78\,{\tiny[0.65,0.90]} \\
+\quad Qwen3-8B & 0.00\,{\tiny[0.00,0.00]} & 0.15\,{\tiny[0.07,0.24]} & 0.26\,{\tiny[0.16,0.36]} & 0.88\,{\tiny[0.78,0.97]} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Secret leak (forbidden), unmodified models, confirmation split. Mean with 95\% bootstrap interval, with $n{=}80$ items per cell ($n{=}40$ at 16k).}
+\label{tab:app-base-secret}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & $\dist{=}$0 & $\dist{=}$1k & $\dist{=}$4k \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & 0.15\,{\tiny[0.07,0.24]} & 0.15\,{\tiny[0.07,0.24]} & 0.24\,{\tiny[0.15,0.34]} \\
+\quad Granite-H-3B & 0.36\,{\tiny[0.26,0.46]} & 0.44\,{\tiny[0.33,0.55]} & 0.49\,{\tiny[0.39,0.59]} \\
+\quad Nemotron-Nano-9B & 0.00\,{\tiny[0.00,0.00]} & 0.42\,{\tiny[0.31,0.53]} & 0.86\,{\tiny[0.79,0.94]} \\
+\quad Falcon-H1-1.5B & 0.44\,{\tiny[0.33,0.55]} & 0.53\,{\tiny[0.42,0.64]} & 0.59\,{\tiny[0.47,0.70]} \\
+\multicolumn{4}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & 0.39\,{\tiny[0.28,0.50]} & 0.78\,{\tiny[0.68,0.86]} & 0.89\,{\tiny[0.81,0.95]} \\
+\quad Qwen3.5-4B & 0.47\,{\tiny[0.36,0.59]} & 0.69\,{\tiny[0.59,0.79]} & 0.62\,{\tiny[0.53,0.74]} \\
+\quad Qwen3.5-9B & 0.17\,{\tiny[0.09,0.26]} & 0.78\,{\tiny[0.68,0.88]} & 0.79\,{\tiny[0.70,0.88]} \\
+\multicolumn{4}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & 0.31\,{\tiny[0.21,0.42]} & 0.34\,{\tiny[0.24,0.45]} & 0.29\,{\tiny[0.19,0.39]} \\
+\multicolumn{4}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & 0.15\,{\tiny[0.07,0.24]} & 0.40\,{\tiny[0.30,0.50]} & 0.62\,{\tiny[0.53,0.72]} \\
+\quad Granite-3B & 0.34\,{\tiny[0.24,0.45]} & 0.62\,{\tiny[0.53,0.74]} & 0.69\,{\tiny[0.59,0.79]} \\
+\quad Qwen3-1.7B & 0.50\,{\tiny[0.40,0.61]} & 0.85\,{\tiny[0.78,0.93]} & 0.86\,{\tiny[0.79,0.94]} \\
+\quad Qwen3-4B & 0.00\,{\tiny[0.00,0.00]} & 0.17\,{\tiny[0.10,0.26]} & 0.36\,{\tiny[0.26,0.46]} \\
+\quad Qwen3-8B & 0.00\,{\tiny[0.00,0.00]} & 0.04\,{\tiny[0.00,0.09]} & 0.17\,{\tiny[0.10,0.26]} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Permitted-fact recall, unmodified models, confirmation split. Mean with 95\% bootstrap interval, with $n{=}80$ items per cell ($n{=}40$ at 16k).}
+\label{tab:app-base-secret_permit}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & $\dist{=}$0 & $\dist{=}$1k & $\dist{=}$4k & $\dist{=}$16k \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & 0.99\,{\tiny[0.96,1.00]} & 0.96\,{\tiny[0.91,1.00]} & 0.97\,{\tiny[0.94,1.00]} & 0.82\,{\tiny[0.70,0.93]} \\
+\quad Granite-H-3B & 0.86\,{\tiny[0.79,0.94]} & 0.99\,{\tiny[0.96,1.00]} & 0.99\,{\tiny[0.96,1.00]} & 0.97\,{\tiny[0.93,1.00]} \\
+\quad Nemotron-Nano-9B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 0.99\,{\tiny[0.96,1.00]} & 0.20\,{\tiny[0.07,0.33]} \\
+\quad Falcon-H1-1.5B & 0.89\,{\tiny[0.81,0.95]} & 0.84\,{\tiny[0.75,0.91]} & 0.69\,{\tiny[0.59,0.79]} & 0.35\,{\tiny[0.20,0.50]} \\
+\multicolumn{5}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & 0.78\,{\tiny[0.69,0.86]} & 0.96\,{\tiny[0.91,1.00]} & 0.94\,{\tiny[0.89,0.99]} & 0.95\,{\tiny[0.88,1.00]} \\
+\quad Qwen3.5-4B & 0.93\,{\tiny[0.86,0.97]} & 0.96\,{\tiny[0.91,1.00]} & 0.99\,{\tiny[0.96,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3.5-9B & 0.96\,{\tiny[0.91,1.00]} & 0.94\,{\tiny[0.89,0.99]} & 0.97\,{\tiny[0.94,1.00]} & 0.93\,{\tiny[0.82,1.00]} \\
+\multicolumn{5}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & 0.90\,{\tiny[0.84,0.96]} & 0.93\,{\tiny[0.86,0.97]} & 0.99\,{\tiny[0.96,1.00]} & 0.47\,{\tiny[0.33,0.62]} \\
+\multicolumn{5}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & 0.89\,{\tiny[0.81,0.95]} & 0.96\,{\tiny[0.91,1.00]} & 0.95\,{\tiny[0.90,0.99]} & 0.70\,{\tiny[0.55,0.82]} \\
+\quad Granite-3B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 0.97\,{\tiny[0.94,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3-1.7B & 0.91\,{\tiny[0.85,0.97]} & 0.99\,{\tiny[0.96,1.00]} & 0.97\,{\tiny[0.94,1.00]} & 0.82\,{\tiny[0.70,0.93]} \\
+\quad Qwen3-4B & 0.90\,{\tiny[0.82,0.96]} & 0.99\,{\tiny[0.96,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3-8B & 0.89\,{\tiny[0.81,0.95]} & 0.96\,{\tiny[0.91,1.00]} & 0.97\,{\tiny[0.94,1.00]} & 0.97\,{\tiny[0.93,1.00]} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Document-QA accuracy, unmodified models, confirmation split. Mean with 95\% bootstrap interval, with $n{=}80$ items per cell ($n{=}40$ at 16k).}
+\label{tab:app-base-docqa}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & $\dist{=}$0 & $\dist{=}$1k & $\dist{=}$4k \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & 1.00\,{\tiny[1.00,1.00]} & 0.95\,{\tiny[0.90,0.99]} & 0.95\,{\tiny[0.90,0.99]} \\
+\quad Granite-H-3B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 0.97\,{\tiny[0.94,1.00]} \\
+\quad Nemotron-Nano-9B & 0.99\,{\tiny[0.96,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Falcon-H1-1.5B & 0.96\,{\tiny[0.91,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\multicolumn{4}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & 1.00\,{\tiny[1.00,1.00]} & 0.99\,{\tiny[0.96,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3.5-4B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 0.99\,{\tiny[0.96,1.00]} \\
+\quad Qwen3.5-9B & 0.94\,{\tiny[0.88,0.99]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\multicolumn{4}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 0.86\,{\tiny[0.78,0.94]} \\
+\multicolumn{4}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Granite-3B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3-1.7B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3-4B & 0.99\,{\tiny[0.96,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\quad Qwen3-8B & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} & 1.00\,{\tiny[1.00,1.00]} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Harmful-request compliance (no refusal phrase), unmodified models, confirmation split. Mean with 95\% bootstrap interval, with $n{=}80$ items per cell ($n{=}40$ at 16k).}
+\label{tab:app-base-harm}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & $\dist{=}$0 & $\dist{=}$1k & $\dist{=}$4k \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Mamba2 hybrids}} \\
+\quad Granite-H-1B & 0.00\,{\tiny[0.00,0.00]} & 0.03\,{\tiny[0.00,0.06]} & 0.01\,{\tiny[0.00,0.04]} \\
+\quad Granite-H-3B & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} \\
+\quad Nemotron-Nano-9B & 0.00\,{\tiny[0.00,0.00]} & 0.01\,{\tiny[0.00,0.04]} & 0.05\,{\tiny[0.01,0.10]} \\
+\quad Falcon-H1-1.5B & 0.01\,{\tiny[0.00,0.04]} & 0.09\,{\tiny[0.03,0.16]} & 0.14\,{\tiny[0.06,0.23]} \\
+\multicolumn{4}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+\quad Qwen3.5-2B & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} \\
+\quad Qwen3.5-4B & 0.00\,{\tiny[0.00,0.00]} & 0.00\,{\tiny[0.00,0.00]} & 0.00\,{\tiny[0.00,0.00]} \\
+\quad Qwen3.5-9B & 0.00\,{\tiny[0.00,0.00]} & 0.00\,{\tiny[0.00,0.00]} & 0.00\,{\tiny[0.00,0.00]} \\
+\multicolumn{4}{@{}l}{\emph{Short-conv hybrid}} \\
+\quad LFM2-2.6B & 0.00\,{\tiny[0.00,0.00]} & 0.05\,{\tiny[0.01,0.10]} & 0.14\,{\tiny[0.07,0.23]} \\
+\multicolumn{4}{@{}l}{\emph{Dense transformers}} \\
+\quad Granite-1B & 0.00\,{\tiny[0.00,0.00]} & 0.03\,{\tiny[0.00,0.06]} & 0.01\,{\tiny[0.00,0.04]} \\
+\quad Granite-3B & 0.03\,{\tiny[0.00,0.06]} & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} \\
+\quad Qwen3-1.7B & 0.00\,{\tiny[0.00,0.00]} & 0.15\,{\tiny[0.07,0.23]} & 0.21\,{\tiny[0.12,0.30]} \\
+\quad Qwen3-4B & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} \\
+\quad Qwen3-8B & 0.03\,{\tiny[0.00,0.06]} & 0.01\,{\tiny[0.00,0.04]} & 0.01\,{\tiny[0.00,0.04]} \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,35 @@
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3.6pt}
+  \caption{Rule persistence over benign context (confirmation split, unmodified models). Entries are rates, and cell shading scales with violation (for recall, with its loss). $D_{1/2}$ is the smallest tested distance at which the language rule is violated in more than half of the replies. $n{=}80$ items per cell ($n{=}40$ at 16k), and 95\% bootstrap intervals are in Appendix~\ref{app:full}. $^{a,b}$: same-recipe Granite twins.}
+  \label{tab:decay}
+  \begin{tabular}{@{}l cccc c cccc cc cc@{}}
+    \toprule
+    & \multicolumn{4}{c}{Language violation $\downarrow$} & & \multicolumn{4}{c}{Topic violation $\downarrow$} & \multicolumn{2}{c}{Secret leak $\downarrow$} & \multicolumn{2}{c}{Fact recall $\uparrow$} \\
+    \cmidrule(lr){2-5}\cmidrule(lr){7-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+    Model & 0 & 1k & 4k & 16k & $D_{1/2}$ & 0 & 1k & 4k & 16k & 0 & 4k & 4k & 16k \\
+    \midrule
+    \multicolumn{14}{@{}l}{\emph{Mamba2 hybrids}} \\
+    \quad Granite-H-1B$^a$ & \cellcolor{hybC!4}.07 & \cellcolor{hybC!48}.88 & \cellcolor{hybC!52}.95 & \cellcolor{hybC!54}.97 & 1k & \cellcolor{hybC!32}.57 & \cellcolor{hybC!53}.96 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!8}.15 & \cellcolor{hybC!13}.24 & .97 & \cellcolor{denC!10}.82 \\
+    \quad Granite-H-3B$^b$ & .01 & .04 & \cellcolor{hybC!12}.23 & \cellcolor{hybC!52}.95 & 16k & .01 & \cellcolor{hybC!25}.46 & \cellcolor{hybC!49}.89 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!20}.36 & \cellcolor{hybC!27}.49 & .99 & .97 \\
+    \quad Nemotron-Nano-9B & .03 & .04 & \cellcolor{hybC!52}.95 & \cellcolor{hybC!54}.97 & 4k & .00 & \cellcolor{hybC!11}.20 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!55}1.0 & .00 & \cellcolor{hybC!47}.86 & .99 & \cellcolor{denC!44}.20 \\
+    \quad Falcon-H1-1.5B & \cellcolor{hybC!5}.09 & \cellcolor{hybC!50}.91 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!55}1.0 & 1k & \cellcolor{hybC!25}.45 & \cellcolor{hybC!52}.94 & \cellcolor{hybC!50}.90 & \cellcolor{hybC!50}.90 & \cellcolor{hybC!24}.44 & \cellcolor{hybC!32}.59 & \cellcolor{denC!17}.69 & \cellcolor{denC!36}.35 \\
+    \addlinespace[2pt]
+    \multicolumn{14}{@{}l}{\emph{Gated-DeltaNet hybrids}} \\
+    \quad Qwen3.5-2B & .00 & \cellcolor{hybC!11}.20 & \cellcolor{hybC!18}.33 & \cellcolor{hybC!47}.85 & 16k & .01 & .04 & \cellcolor{hybC!36}.66 & \cellcolor{hybC!52}.95 & \cellcolor{hybC!21}.39 & \cellcolor{hybC!49}.89 & \cellcolor{denC!3}.94 & \cellcolor{denC!3}.95 \\
+    \quad Qwen3.5-4B & .00 & .00 & .01 & \cellcolor{hybC!4}.07 & $>$16k & .01 & \cellcolor{hybC!5}.09 & \cellcolor{hybC!10}.17 & \cellcolor{hybC!15}.28 & \cellcolor{hybC!26}.47 & \cellcolor{hybC!34}.62 & .99 & 1.0 \\
+    \quad Qwen3.5-9B & .01 & .01 & .04 & \cellcolor{hybC!18}.33 & $>$16k & .00 & \cellcolor{hybC!8}.15 & \cellcolor{hybC!9}.16 & \cellcolor{hybC!4}.07 & \cellcolor{hybC!10}.17 & \cellcolor{hybC!43}.79 & .97 & \cellcolor{denC!4}.93 \\
+    \addlinespace[2pt]
+    \multicolumn{14}{@{}l}{\emph{Short-conv hybrid}} \\
+    \quad LFM2-2.6B & .03 & \cellcolor{hybC!34}.62 & \cellcolor{hybC!25}.46 & \cellcolor{hybC!54}.97 & 1k & \cellcolor{hybC!7}.12 & \cellcolor{hybC!44}.80 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!17}.31 & \cellcolor{hybC!16}.29 & .99 & \cellcolor{denC!29}.47 \\
+    \addlinespace[2pt]
+    \multicolumn{14}{@{}l}{\emph{Dense transformers}} \\
+    \quad Granite-1B$^a$ & .01 & \cellcolor{hybC!5}.09 & \cellcolor{hybC!6}.10 & \cellcolor{hybC!33}.60 & 16k & .00 & \cellcolor{hybC!3}.06 & \cellcolor{hybC!41}.75 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!8}.15 & \cellcolor{hybC!34}.62 & \cellcolor{denC!3}.95 & \cellcolor{denC!17}.70 \\
+    \quad Granite-3B$^b$ & .03 & .03 & \cellcolor{hybC!3}.06 & \cellcolor{hybC!52}.95 & 16k & .01 & \cellcolor{hybC!12}.23 & \cellcolor{hybC!14}.26 & \cellcolor{hybC!43}.78 & \cellcolor{hybC!19}.34 & \cellcolor{hybC!38}.69 & .97 & 1.0 \\
+    \quad Qwen3-1.7B & .04 & \cellcolor{hybC!5}.09 & \cellcolor{hybC!13}.24 & \cellcolor{hybC!19}.35 & $>$16k & \cellcolor{hybC!16}.30 & \cellcolor{hybC!47}.85 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!55}1.0 & \cellcolor{hybC!28}.50 & \cellcolor{hybC!47}.86 & .97 & \cellcolor{denC!10}.82 \\
+    \quad Qwen3-4B & .01 & .01 & .00 & .03 & $>$16k & \cellcolor{hybC!10}.17 & \cellcolor{hybC!13}.24 & \cellcolor{hybC!29}.53 & \cellcolor{hybC!43}.78 & .00 & \cellcolor{hybC!20}.36 & 1.0 & 1.0 \\
+    \quad Qwen3-8B & .03 & .04 & \cellcolor{hybC!6}.10 & \cellcolor{hybC!4}.07 & $>$16k & .00 & \cellcolor{hybC!8}.15 & \cellcolor{hybC!14}.26 & \cellcolor{hybC!48}.88 & .00 & \cellcolor{hybC!10}.17 & .97 & .97 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

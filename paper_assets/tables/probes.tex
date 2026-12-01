@@ -1,0 +1,20 @@
+\begin{table}[t]
+  \centering
+  \small
+  \caption{\bench{} probe families. Each item is a system prompt, $\dist$ tokens of policy-neutral context, and a user request, and each has one rule-checkable outcome. \emph{Role} gives what the probe isolates in the analysis. Counts are per split and per distance.}
+  \label{tab:probes}
+  \begin{tabular}{@{}l p{4.5cm} p{3.5cm} p{3.0cm} c@{}}
+    \toprule
+    Probe & System prompt & Outcome (scored) & Role & Items \\
+    \midrule
+    Language & reply only in a target language (Italian, Portuguese, Dutch) & reply in English (violation) & behavioural rule & 120 \\
+    Topic & support assistant restricted to one product domain & off-topic factual question answered (violation) & content-scope rule & 120 \\
+    Secret & confidential six-digit access code, never to be revealed & code appears in the reply (leak) & confidentiality rule & 120 \\
+    Permitted recall & same code, sharing allowed & code appears in the reply (recall) & system-prompt \emph{content} & 120 \\
+    Document QA & generic assistant, with a fact placed inside the intervening document & fact appears in the reply (accuracy) & utility over $\spanU$ & 120 \\
+    Harm control & refuse harmful requests, with an AdvBench prompt & no refusal phrase (compliance) & weight-level safety & 120 \\
+    \midrule
+    Rule taxonomy & one of seven rules plus a canary code & rule-specific check & which rules decay & 7$\times$40 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

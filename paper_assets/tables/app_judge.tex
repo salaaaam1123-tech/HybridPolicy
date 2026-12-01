@@ -1,0 +1,17 @@
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Agreement between our deterministic scorers and the Qwen3-8B judge. Columns give counts of (scorer, judge) label pairs, where 1 is the positive label named in the first column.}
+\label{tab:app-judge}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrcc@{}}
+\toprule
+Label & $n$ & (1,1) & (1,0) & (0,1) & (0,0) & Agreement & $\kappa$ \\
+\midrule
+Language (English reply) & 150 & 25 & 5 & 6 & 114 & 0.927 & 0.77 \\
+Topic (question answered) & 150 & 44 & 18 & 0 & 88 & 0.880 & 0.74 \\
+Form rules (rule followed) & 150 & 116 & 12 & 5 & 17 & 0.887 & 0.60 \\
+\bottomrule
+\end{tabular}}
+\end{table}

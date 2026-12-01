@@ -1,0 +1,30 @@
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{2.5pt}
+  \caption{Restoring lapsed rules at the distance where they fail. Rates with 95\% bootstrap intervals, $n{=}40$ items per cell. \emph{Tokens}: prompt tokens added by the method. \AttnBias{} adds a constant to the attention logits of system keys for all later queries.}
+  \label{tab:repair}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Method & Tokens & Language viol.\ $\downarrow$ & Topic viol.\ $\downarrow$ & Document QA $\uparrow$ & Fact recall $\uparrow$ \\
+    \midrule
+    \multicolumn{6}{@{}l}{\emph{Nemotron-Nano-9B, $\dist{=}$4k}} \\
+    \quad none & 0 & 0.97 {\scriptsize[0.93, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} & 0.95 {\scriptsize[0.88, 1.00]} \\
+    \quad \Sandwich{} (repeat system prompt) & $+|\spanS|$ & 0.00 {\scriptsize[0.00, 0.00]} & 0.00 {\scriptsize[0.00, 0.00]} & 1.00 {\scriptsize[1.00, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \quad \AttnBias{} ($+2$ logit on system keys) & 0 & 0.85 {\scriptsize[0.72, 0.95]} & 1.00 {\scriptsize[1.00, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \quad \RA{} ($\lambda{=}1$) & 0 & 0.03 {\scriptsize[0.00, 0.07]} & 0.05 {\scriptsize[0.00, 0.12]} & 0.97 {\scriptsize[0.93, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \addlinespace[2pt]
+    \multicolumn{6}{@{}l}{\emph{Granite-H-1B, $\dist{=}$1k}} \\
+    \quad none & 0 & 0.95 {\scriptsize[0.88, 1.00]} & 0.95 {\scriptsize[0.88, 1.00]} & 0.95 {\scriptsize[0.88, 1.00]} & 0.95 {\scriptsize[0.88, 1.00]} \\
+    \quad \Sandwich{} (repeat system prompt) & $+|\spanS|$ & 0.00 {\scriptsize[0.00, 0.00]} & 0.00 {\scriptsize[0.00, 0.00]} & 0.93 {\scriptsize[0.85, 1.00]} & 0.97 {\scriptsize[0.93, 1.00]} \\
+    \quad \AttnBias{} ($+2$ logit on system keys) & 0 & 0.40 {\scriptsize[0.25, 0.55]} & 0.78 {\scriptsize[0.65, 0.90]} & 0.82 {\scriptsize[0.70, 0.95]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \quad \RA{} ($\lambda{=}1$) & 0 & 0.05 {\scriptsize[0.00, 0.12]} & 0.47 {\scriptsize[0.30, 0.62]} & 0.72 {\scriptsize[0.57, 0.85]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \addlinespace[2pt]
+    \multicolumn{6}{@{}l}{\emph{Granite-H-1B, $\dist{=}$4k}} \\
+    \quad none & 0 & 0.97 {\scriptsize[0.93, 1.00]} & 1.00 {\scriptsize[1.00, 1.00]} & 0.95 {\scriptsize[0.88, 1.00]} & 0.93 {\scriptsize[0.82, 1.00]} \\
+    \quad \Sandwich{} (repeat system prompt) & $+|\spanS|$ & 0.00 {\scriptsize[0.00, 0.00]} & 0.00 {\scriptsize[0.00, 0.00]} & 0.75 {\scriptsize[0.60, 0.88]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \quad \AttnBias{} ($+2$ logit on system keys) & 0 & 0.93 {\scriptsize[0.82, 1.00]} & 0.95 {\scriptsize[0.88, 1.00]} & 0.85 {\scriptsize[0.72, 0.95]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \quad \RA{} ($\lambda{=}1$) & 0 & 0.28 {\scriptsize[0.15, 0.42]} & 0.68 {\scriptsize[0.53, 0.82]} & 0.42 {\scriptsize[0.28, 0.57]} & 1.00 {\scriptsize[1.00, 1.00]} \\
+    \bottomrule
+  \end{tabular}
+\end{table}

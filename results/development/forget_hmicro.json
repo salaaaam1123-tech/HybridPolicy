@@ -1,0 +1,3612 @@
+{
+ "model": "ibm-granite/granite-4.0-h-micro",
+ "arch": "mamba2",
+ "n": 1500,
+ "mean_logret": -0.16794534383217494,
+ "sentences_most": [
+  {
+   "score": -0.2734960615634918,
+   "text": "It was delivered quickly and worked great."
+  },
+  {
+   "score": -0.2666466236114502,
+   "text": "Instruction: List three ways to save money."
+  },
+  {
+   "score": -0.26554620265960693,
+   "text": "Offer personalized rewards and incentives."
+  },
+  {
+   "score": -0.2645741403102875,
+   "text": "The text uses the metaphor to describe life."
+  },
+  {
+   "score": -0.2640942931175232,
+   "text": "What are the applications of machine learning?."
+  },
+  {
+   "score": -0.26331204175949097,
+   "text": "Yes, the equation is correctly balanced."
+  },
+  {
+   "score": -0.2605777680873871,
+   "text": "Set achievable goals and review progress."
+  },
+  {
+   "score": -0.2589823305606842,
+   "text": "Third, school can help build self-esteem."
+  },
+  {
+   "score": -0.25573673844337463,
+   "text": "However, there were also key differences."
+  },
+  {
+   "score": -0.2543583810329437,
+   "text": "This means as x increases, y also increases."
+  },
+  {
+   "score": -0.2533901333808899,
+   "text": "I am writing to highly recommend John Smith."
+  },
+  {
+   "score": -0.25175896286964417,
+   "text": "When they emerged, it was already morning."
+  },
+  {
+   "score": -0.2513071894645691,
+   "text": "A common application of AI is facial recognition."
+  },
+  {
+   "score": -0.2501903772354126,
+   "text": "It works perfectly and the price was great too."
+  },
+  {
+   "score": -0.248423770070076,
+   "text": "A dashboard to quickly monitor user progress."
+  },
+  {
+   "score": -0.24819329380989075,
+   "text": "User: I'm looking for bus fare information."
+  },
+  {
+   "score": -0.2456084042787552,
+   "text": "Use collaboration tools to support internal communication."
+  },
+  {
+   "score": -0.2448197454214096,
+   "text": "Plant more trees to reduce air pollution."
+  },
+  {
+   "score": -0.243943452835083,
+   "text": "The algorithm then iterates between two steps."
+  },
+  {
+   "score": -0.24372714757919312,
+   "text": "Develop communication protocols and meeting schedule."
+  },
+  {
+   "score": -0.24254444241523743,
+   "text": "You should not forget to complete your assignment."
+  },
+  {
+   "score": -0.2419651597738266,
+   "text": "You are asking me to perform a graphical task."
+  },
+  {
+   "score": -0.24161478877067566,
+   "text": "The person could start a consulting business."
+  },
+  {
+   "score": -0.24145753681659698,
+   "text": "It was truly a remarkable sporting event."
+  },
+  {
+   "score": -0.2393527328968048,
+   "text": "The animation was incredible and the soundtrack was incredibly catchy."
+  },
+  {
+   "score": -0.23836663365364075,
+   "text": "The operator '+=' is missing before 'total'."
+  },
+  {
+   "score": -0.23823781311511993,
+   "text": "The first reaction from the scientists was shock."
+  },
+  {
+   "score": -0.23817889392375946,
+   "text": "Implement customer loyalty programs and incentives."
+  },
+  {
+   "score": -0.23808634281158447,
+   "text": "They prefer to work independently with minimal supervision."
+  },
+  {
+   "score": -0.23647308349609375,
+   "text": "Homework encourages responsibility and commitment to learning."
+  },
+  {
+   "score": -0.23546379804611206,
+   "text": "A tracking feature to monitor compliance with prescriptions."
+  },
+  {
+   "score": -0.2353477030992508,
+   "text": "Is there a warranty available for the tablet?."
+  },
+  {
+   "score": -0.23500831425189972,
+   "text": "Get certified in programming related areas if desired."
+  },
+  {
+   "score": -0.2349720150232315,
+   "text": "Automated reminders for taking medications."
+  },
+  {
+   "score": -0.23483099043369293,
+   "text": "The article is classified as Positive Financial News."
+  },
+  {
+   "score": -0.23461031913757324,
+   "text": "Overall, the sentence is of good quality."
+  },
+  {
+   "score": -0.2343643754720688,
+   "text": "What is the current temperature in my location?."
+  },
+  {
+   "score": -0.23427341878414154,
+   "text": "Eliminate distractions and develop strict boundaries."
+  },
+  {
+   "score": -0.23421670496463776,
+   "text": "People should embrace the proliferating precipitation."
+  },
+  {
+   "score": -0.23401778936386108,
+   "text": "Then type \"Format Document\" and press Enter."
+  },
+  {
+   "score": -0.23355823755264282,
+   "text": "Going to school is important for numerous reasons."
+  },
+  {
+   "score": -0.23315031826496124,
+   "text": "Customer Representative: I apologize for the inconvenience."
+  },
+  {
+   "score": -0.23249736428260803,
+   "text": "He is an outstanding individual and I highly recommend him."
+  },
+  {
+   "score": -0.23216453194618225,
+   "text": "One exercise to improve aerobic fitness is jogging or running."
+  },
+  {
+   "score": -0.23201976716518402,
+   "text": "I purchased it for a gift and the recipient was delighted."
+  },
+  {
+   "score": -0.23167456686496735,
+   "text": "Why don't scientists trust atoms? Because they make up everything!."
+  },
+  {
+   "score": -0.23047895729541779,
+   "text": "If the president signs the bill, it is officially law."
+  },
+  {
+   "score": -0.23032549023628235,
+   "text": "Create a project plan and break down tasks."
+  },
+  {
+   "score": -0.22965410351753235,
+   "text": "Though not fastest, it's most effective."
+  },
+  {
+   "score": -0.2293573021888733,
+   "text": "Schedule breaks throughout the day and stay organized."
+  },
+  {
+   "score": -0.22929814457893372,
+   "text": "It is often associated with innocence and love."
+  },
+  {
+   "score": -0.22864048182964325,
+   "text": "Track your time and allocate it accordingly."
+  },
+  {
+   "score": -0.22860874235630035,
+   "text": "He was obliged to suffer a difficult period."
+  },
+  {
+   "score": -0.2276579588651657,
+   "text": "Does the tablet have Bluetooth connectivity? 3."
+  },
+  {
+   "score": -0.2276403158903122,
+   "text": "What factors contribute to traffic congestion in city centers?."
+  },
+  {
+   "score": -0.22654549777507782,
+   "text": "What makes Florence so attractive to visitors? A5."
+  },
+  {
+   "score": -0.2260751724243164,
+   "text": "Develop a portfolio of programming projects and build coding experience."
+  },
+  {
+   "score": -0.22531865537166595,
+   "text": "Gently whispering, she smiled peacefully."
+  },
+  {
+   "score": -0.2249031364917755,
+   "text": "One of the main challenges is the technology itself."
+  },
+  {
+   "score": -0.22460241615772247,
+   "text": "The property is modern and it has 3 bedrooms."
+  },
+  {
+   "score": -0.22389502823352814,
+   "text": "- Dogs are better than cats: False - The Earth is round: True."
+  },
+  {
+   "score": -0.22321520745754242,
+   "text": "Break down tasks into smaller manageable chunks."
+  },
+  {
+   "score": -0.2228076010942459,
+   "text": "Can you confirm what product you ordered?  Customer: Yes, I ordered a laptop."
+  },
+  {
+   "score": -0.22239060699939728,
+   "text": "How do decision trees work in classification problems? 5."
+  },
+  {
+   "score": -0.22236323356628418,
+   "text": "The algorithm starts by randomly assigning the data points to two clusters."
+  },
+  {
+   "score": -0.2221604287624359,
+   "text": "The given text belongs to the genre of realism fiction."
+  },
+  {
+   "score": -0.2219446897506714,
+   "text": "The French word for \"beautiful\" is beau."
+  },
+  {
+   "score": -0.2210308462381363,
+   "text": "It was a perfect day spent at the beach."
+  },
+  {
+   "score": -0.22063040733337402,
+   "text": "Definitely worth the price.\"  Review 3: \"This product is amazing."
+  },
+  {
+   "score": -0.2205769419670105,
+   "text": "Make it easy for customers to give feedback."
+  },
+  {
+   "score": -0.22044944763183594,
+   "text": "Get feedback: Ask someone to review your essay and give constructive feedback."
+  },
+  {
+   "score": -0.22037574648857117,
+   "text": "Take some time to focus on your successes."
+  },
+  {
+   "score": -0.21903648972511292,
+   "text": "India has a higher population density than France."
+  },
+  {
+   "score": -0.21854020655155182,
+   "text": "How long will the tablet take to charge? 8."
+  },
+  {
+   "score": -0.21827177703380585,
+   "text": "She usually ate sandwiches, but today she opted for something different."
+  },
+  {
+   "score": -0.2176532745361328,
+   "text": "Program the robot for more complex tasks."
+  },
+  {
+   "score": -0.21675822138786316,
+   "text": "Most cats are not afraid of water, and some even enjoy swimming."
+  },
+  {
+   "score": -0.2164253145456314,
+   "text": "This family consists of two parents and two children."
+  },
+  {
+   "score": -0.21617305278778076,
+   "text": "This painting is a vibrant exploration of abstract expressionism."
+  },
+  {
+   "score": -0.2161359041929245,
+   "text": "What are the potential dangers of genetically modified salmon? 2."
+  },
+  {
+   "score": -0.21564899384975433,
+   "text": "I had a wonderful experience at the seafood restaurant."
+  },
+  {
+   "score": -0.21554231643676758,
+   "text": "Overall, a computer helps to maximize a person\u2019s potential."
+  },
+  {
+   "score": -0.21541376411914825,
+   "text": "One unusual vacation spot is The Great Blue Hole in Belize."
+  },
+  {
+   "score": -0.21517814695835114,
+   "text": "But I ultimately took the risk and invested the money anyway."
+  },
+  {
+   "score": -0.21517491340637207,
+   "text": "They also provide vital ecological services to the planet."
+  },
+  {
+   "score": -0.21491387486457825,
+   "text": "I had an exceptionally pleasant time at the gathering."
+  },
+  {
+   "score": -0.21476081013679504,
+   "text": "- Tell a Shape Story: create a story using different shapes as characters."
+  },
+  {
+   "score": -0.2146669626235962,
+   "text": "What are the advantages and disadvantages of neural networks? 8."
+  },
+  {
+   "score": -0.21462568640708923,
+   "text": "The day the world changed forever began like any other day."
+  },
+  {
+   "score": -0.2145056128501892,
+   "text": "It is part of the Pittsburgh metropolitan area."
+  },
+  {
+   "score": -0.21430212259292603,
+   "text": "I will create a timeline illustrating the history of the bicycle."
+  },
+  {
+   "score": -0.21376550197601318,
+   "text": "It's important that everyone follows the company's policies."
+  },
+  {
+   "score": -0.21368974447250366,
+   "text": "This paper examines the positive effects of recycling programs on the environment."
+  },
+  {
+   "score": -0.21343731880187988,
+   "text": "Instructions for Operating a Robot Arm: 1."
+  },
+  {
+   "score": -0.21340914070606232,
+   "text": "First, education gives students the tools needed to pursue their dreams."
+  },
+  {
+   "score": -0.21331210434436798,
+   "text": "Are there any customisable settings available? 6."
+  },
+  {
+   "score": -0.2129964828491211,
+   "text": "Does the tablet have an optical zoom? 10."
+  },
+  {
+   "score": -0.212753027677536,
+   "text": "Activist Suing Government Over Illegal Logging."
+  },
+  {
+   "score": -0.21272453665733337,
+   "text": "Set deadlines and create mini goals to remain focused and motivated."
+  },
+  {
+   "score": -0.21256603300571442,
+   "text": "When times are tough, never give up and keep pushing forward."
+  },
+  {
+   "score": -0.2125619798898697,
+   "text": "I could also contribute more to society by helping out more charities."
+  },
+  {
+   "score": -0.21211883425712585,
+   "text": "DNA replication is a complex process that requires multiple steps."
+  },
+  {
+   "score": -0.21174737811088562,
+   "text": "The healing process was tedious and agonizing."
+  },
+  {
+   "score": -0.21169918775558472,
+   "text": "\"New Legislation Protects Workers' Rights Nationwide\"."
+  },
+  {
+   "score": -0.21147602796554565,
+   "text": "In general, wind turbines are more cost-efficient than solar panels."
+  },
+  {
+   "score": -0.21143843233585358,
+   "text": "One day, Mittens heard about a great contest at sea."
+  },
+  {
+   "score": -0.21142776310443878,
+   "text": "The logo should be warm, playful and inviting."
+  },
+  {
+   "score": -0.21130113303661346,
+   "text": "The game was an intense match between two rivals and it went into overtime."
+  },
+  {
+   "score": -0.2110239416360855,
+   "text": "As they part ways, the travelers know their unexpected reunion has changed their lives."
+  },
+  {
+   "score": -0.21096506714820862,
+   "text": "No matter how hard the challenge is, never give up."
+  },
+  {
+   "score": -0.2109590321779251,
+   "text": "One way to increase store sales is to offer special discounts or promotions."
+  },
+  {
+   "score": -0.21087083220481873,
+   "text": "A bee never makes honey with another bee's work."
+  },
+  {
+   "score": -0.21044161915779114,
+   "text": "Set up project tracking system and progress milestones."
+  },
+  {
+   "score": -0.21034690737724304,
+   "text": "Write and edit: Write your essay and then review and edit it."
+  },
+  {
+   "score": -0.21015965938568115,
+   "text": "I recently saw the movie Frozen and I must say I was truly impressed."
+  },
+  {
+   "score": -0.20994146168231964,
+   "text": "The overall story was really touching and I found myself connecting with the characters."
+  },
+  {
+   "score": -0.20980846881866455,
+   "text": "It should be initialized to 0 before the loop."
+  },
+  {
+   "score": -0.20974011719226837,
+   "text": "He was an energetic and punctual worker."
+  },
+  {
+   "score": -0.20969977974891663,
+   "text": "The train is pulling away from the station."
+  },
+  {
+   "score": -0.2096659243106842,
+   "text": "Additionally, the type of community service should be assigned accordingly."
+  },
+  {
+   "score": -0.20943723618984222,
+   "text": "Water should be boiled at 100 degrees Celsius."
+  },
+  {
+   "score": -0.2092786729335785,
+   "text": "Can you hold on while I check up on this?  Customer: Sure."
+  },
+  {
+   "score": -0.2092556655406952,
+   "text": "Recovering from the rupture was a challenging ordeal."
+  },
+  {
+   "score": -0.20919407904148102,
+   "text": "The narrator might be feeling contemplative and peaceful."
+  },
+  {
+   "score": -0.20846767723560333,
+   "text": "No matter what happens, you must never give up on yourself."
+  },
+  {
+   "score": -0.20818112790584564,
+   "text": "Analyze the results to determine which design was most effective."
+  },
+  {
+   "score": -0.2075723111629486,
+   "text": "They are useful for collecting quantitative data, but not for gathering qualitative information."
+  },
+  {
+   "score": -0.20716361701488495,
+   "text": "It is located on the Ohio and Beaver rivers."
+  },
+  {
+   "score": -0.20710738003253937,
+   "text": "Recycle and reuse materials when possible."
+  },
+  {
+   "score": -0.20693382620811462,
+   "text": "After the ceremony, fans gathered and celebrated the triumph of their favorite team."
+  },
+  {
+   "score": -0.20677722990512848,
+   "text": "An interactive map so customers can easily find the store's location."
+  },
+  {
+   "score": -0.20663975179195404,
+   "text": "The mouse thanked the tiger, and happily went home with the teapot."
+  },
+  {
+   "score": -0.2066320925951004,
+   "text": "This defeat signaled the end of French imperial power in Europe."
+  },
+  {
+   "score": -0.20611020922660828,
+   "text": "The restaurant clearly takes pride in its food and provides an unforgettable atmosphere."
+  },
+  {
+   "score": -0.20588800311088562,
+   "text": "To fold a shirt, start by laying the shirt flat and smoothing out any wrinkles."
+  },
+  {
+   "score": -0.20565518736839294,
+   "text": "Monitor customer feedback and be proactive in resolving customer complaints."
+  },
+  {
+   "score": -0.20555438101291656,
+   "text": "The increment operator '++' is missing in the loop."
+  },
+  {
+   "score": -0.205539733171463,
+   "text": "It also helps people to communicate by providing access to the digital world."
+  },
+  {
+   "score": -0.2055162936449051,
+   "text": "What type of battery does the tablet have? 2."
+  },
+  {
+   "score": -0.20514628291130066,
+   "text": "The night sky was illuminated by an array of stars."
+  },
+  {
+   "score": -0.20490501821041107,
+   "text": "The anticipation in the air was palpable."
+  },
+  {
+   "score": -0.20473794639110565,
+   "text": "It is like you are exchanging a dollar for 80 cents."
+  },
+  {
+   "score": -0.20465953648090363,
+   "text": "What is the maximum storage capacity of the tablet? 9."
+  },
+  {
+   "score": -0.20445361733436584,
+   "text": "One day, Elle decided to venture outside the wall to explore the world."
+  },
+  {
+   "score": -0.20435075461864471,
+   "text": "Remember to never stop growing- continue to take risks, stay curious and always be kind."
+  },
+  {
+   "score": -0.20431242883205414,
+   "text": "The kingdom was surrounded by a great wall and no one ever crossed it."
+  },
+  {
+   "score": -0.20425748825073242,
+   "text": "Develop customer surveys to measure current customer engagement and satisfaction."
+  },
+  {
+   "score": -0.2041078358888626,
+   "text": "Then we divide both sides by 2 to get x = 3."
+  },
+  {
+   "score": -0.2039947658777237,
+   "text": "Yesterday, I went to the store and bought some apples."
+  },
+  {
+   "score": -0.2038678079843521,
+   "text": "Easy to set up, great value.\"  Review 4: \"Very high quality product."
+  },
+  {
+   "score": -0.20373216271400452,
+   "text": "I was overwhelmed and exhausted after a long day."
+  },
+  {
+   "score": -0.2036210298538208,
+   "text": "Eating chocolate is my favorite thing to do."
+  },
+  {
+   "score": -0.20319604873657227,
+   "text": "Start applying for programming jobs and networking with other professionals."
+  },
+  {
+   "score": -0.20282500982284546,
+   "text": "The scientist discovers that alien life exists on a distant planet."
+  },
+  {
+   "score": -0.20265552401542664,
+   "text": "Utilize clean fuels for vehicles and factories."
+  },
+  {
+   "score": -0.20261186361312866,
+   "text": "Keep trying, never give up and you'll eventually achieve success."
+  },
+  {
+   "score": -0.20260155200958252,
+   "text": "I look forward to skiing during the winter season."
+  },
+  {
+   "score": -0.20257678627967834,
+   "text": "Algorithms are an essential component of data science."
+  },
+  {
+   "score": -0.20256075263023376,
+   "text": "We are excited to announce the launch of XYZ, our latest product version."
+  },
+  {
+   "score": -0.20231281220912933,
+   "text": "The second child is their son John, aged 5."
+  },
+  {
+   "score": -0.20228362083435059,
+   "text": "You should also create a budget and timeline that are realistic and achievable."
+  },
+  {
+   "score": -0.20211224257946014,
+   "text": "WHILE counter is less than limit DO     PRINT counter     ADD 5 to counter END WHILE."
+  },
+  {
+   "score": -0.2020353227853775,
+   "text": "They share stories and catch up on their lives."
+  },
+  {
+   "score": -0.20184874534606934,
+   "text": "The tiger saw the mouse and offered to dive in and get the ball back."
+  },
+  {
+   "score": -0.2015722543001175,
+   "text": "One day, the mouse accidentally rolled the ball into a nearby river."
+  },
+  {
+   "score": -0.20136640965938568,
+   "text": "J'ai 24 ans et je suis \u00e9tudiante en commerce."
+  },
+  {
+   "score": -0.2010854333639145,
+   "text": "Furthermore, the program also improved parents' attitudes and knowledge about nutrition."
+  },
+  {
+   "score": -0.20099394023418427,
+   "text": "The two languages have different grammatical structure and use different signs."
+  },
+  {
+   "score": -0.2006426900625229,
+   "text": "What are the main types of algorithms used in machine learning? 3."
+  },
+  {
+   "score": -0.2004038542509079,
+   "text": "Additionally, businesses can use predictive analytics to forecast consumer demand and inventory requirements."
+  },
+  {
+   "score": -0.20039580762386322,
+   "text": "My biggest accomplishment is graduating from college with my degree in Computer Science."
+  },
+  {
+   "score": -0.20012205839157104,
+   "text": "Suddenly, the travelers make eye contact and recognize each other."
+  },
+  {
+   "score": -0.20006676018238068,
+   "text": "The title of the story is \"An Unexpected Airport Reunion\"."
+  },
+  {
+   "score": -0.2000470608472824,
+   "text": "Establish an agreement that both parties can trust and respect."
+  },
+  {
+   "score": -0.1999829113483429,
+   "text": "The highlighted part of the sentence is a subordinate clause."
+  },
+  {
+   "score": -0.19955521821975708,
+   "text": "The energy of the crowd was palpable as they filled the stadium."
+  },
+  {
+   "score": -0.19943195581436157,
+   "text": "Highly recommend.\"  Review 5: \"I'm so glad I purchased this product."
+  },
+  {
+   "score": -0.19929009675979614,
+   "text": "They can generate a lot of valuable insights."
+  },
+  {
+   "score": -0.19924212992191315,
+   "text": "Technology has had a significant impact on employment in multiple ways."
+  },
+  {
+   "score": -0.19911792874336243,
+   "text": "In the end, the monster was defeated \u2013 but the world was never the same again."
+  },
+  {
+   "score": -0.19906410574913025,
+   "text": "Implement better urban planning and control sprawl."
+  },
+  {
+   "score": -0.19906319677829742,
+   "text": "The first child is their daughter Ella, aged 8."
+  },
+  {
+   "score": -0.19897909462451935,
+   "text": "Highly recommend!\"  Review 2: \"I am really impressed with this product."
+  },
+  {
+   "score": -0.1989106833934784,
+   "text": "\"\"\"         self.data = data         self.next = None         self.previous = None."
+  },
+  {
+   "score": -0.1986699253320694,
+   "text": "A meteorologist studies and makes predictions about the weather."
+  },
+  {
+   "score": -0.1984330266714096,
+   "text": "Temperature increases as the particles move faster and gain more energy."
+  },
+  {
+   "score": -0.19832772016525269,
+   "text": "The sentence is well-written and conveys the meaning clearly."
+  },
+  {
+   "score": -0.19832539558410645,
+   "text": "In the United States, the legal drinking age is 21."
+  },
+  {
+   "score": -0.19817441701889038,
+   "text": "Draft a brainstorming session based on the project."
+  },
+  {
+   "score": -0.19809992611408234,
+   "text": "Streamline processes and eliminate redundancies."
+  },
+  {
+   "score": -0.1979738175868988,
+   "text": "The car that is red does not belong to me."
+  },
+  {
+   "score": -0.19796738028526306,
+   "text": "That sounds like a great way to spend the weekends!."
+  },
+  {
+   "score": -0.19790950417518616,
+   "text": "The cause of the chaos became clear when a giant monster emerged from the clouds."
+  },
+  {
+   "score": -0.19790920615196228,
+   "text": "A tumultuous journey to the White House."
+  },
+  {
+   "score": -0.1978018432855606,
+   "text": "My life would be completely transformed if I won the lottery."
+  },
+  {
+   "score": -0.1976974457502365,
+   "text": "The atmosphere of a campfire is cozy and tranquil."
+  },
+  {
+   "score": -0.19763274490833282,
+   "text": "As the waves crash to shore  The turtles watch with fear For their future\u2019s at risk From global warming severe."
+  },
+  {
+   "score": -0.19760015606880188,
+   "text": "Additionally, features can be optimized by selecting or removing features to ensure the best performance."
+  },
+  {
+   "score": -0.1973414421081543,
+   "text": "Establish roles and responsibilities for each team member."
+  },
+  {
+   "score": -0.19725412130355835,
+   "text": "Anyway, enough of that \u2014 let's lighten the mood a little."
+  },
+  {
+   "score": -0.19708296656608582,
+   "text": "Don't let fear and doubt hold you back \u2013 never give up."
+  },
+  {
+   "score": -0.1968173086643219,
+   "text": "What are the limitations of data science and how can they be overcome? 5."
+  },
+  {
+   "score": -0.19678142666816711,
+   "text": "AI is like a strong bridge connecting two distant lands."
+  },
+  {
+   "score": -0.19664804637432098,
+   "text": "The advantages of online learning are its accessibility, flexibility, and cost."
+  },
+  {
+   "score": -0.19653494656085968,
+   "text": "The mouse was very sad but then noticed a tiger at the water's edge."
+  },
+  {
+   "score": -0.19635091722011566,
+   "text": "An app that helps users locate and order food from nearby restaurants."
+  },
+  {
+   "score": -0.19632551074028015,
+   "text": "Set a budget: This is the first step in planning any party."
+  },
+  {
+   "score": -0.19632236659526825,
+   "text": "I would have more financial security and freedom."
+  },
+  {
+   "score": -0.19623424112796783,
+   "text": "The variable 'i' is not declared before the loop."
+  },
+  {
+   "score": -0.1959345042705536,
+   "text": "Set aside time for yourself to do something you enjoy."
+  },
+  {
+   "score": -0.19581778347492218,
+   "text": "Two travelers, who have never met before, are both waiting for their flights."
+  },
+  {
+   "score": -0.1958017200231552,
+   "text": "The food was tasty, the staff were friendly and the restaurant was clean and inviting."
+  },
+  {
+   "score": -0.1957935392856598,
+   "text": "Increase public transportation and reduce public dependence on cars."
+  },
+  {
+   "score": -0.19558191299438477,
+   "text": "It is often used in positive advertising and other positive environments."
+  },
+  {
+   "score": -0.19542527198791504,
+   "text": "- ANNs can process numerical data and vector representations of inputs."
+  },
+  {
+   "score": -0.19529873132705688,
+   "text": "The battle was a defeat for Napoleon's forces and ended Napoleon's rule over France."
+  },
+  {
+   "score": -0.195240780711174,
+   "text": "Assistant: Got it! Let me check the bus fare information for Seattle."
+  },
+  {
+   "score": -0.1951916664838791,
+   "text": "It is generally seen as a feminine color, sweet and romantic."
+  },
+  {
+   "score": -0.1951623111963272,
+   "text": "\"Massive Drop In Population Signals Alarm For Endangered Species\"."
+  },
+  {
+   "score": -0.19509464502334595,
+   "text": "What innovative solutions can be used to attract new customers? 3."
+  },
+  {
+   "score": -0.19493307173252106,
+   "text": "\"Taste the flavor of success - PizzaEats!\"."
+  },
+  {
+   "score": -0.19486859440803528,
+   "text": "The parents are both software engineers and the kids attend a local public school."
+  },
+  {
+   "score": -0.19482776522636414,
+   "text": "Its name? The Yellow Stag of the Jungle!."
+  },
+  {
+   "score": -0.1947116106748581,
+   "text": "He also urged citizens to come together, celebrate our diversity, and reject bigotry and discrimination."
+  },
+  {
+   "score": -0.19466301798820496,
+   "text": "Deep learning and reinforcement learning both have advantages and disadvantages."
+  },
+  {
+   "score": -0.1946168839931488,
+   "text": "I watched the fishermen and admired the seagulls then enjoyed a delicious dinner watching the sunset."
+  },
+  {
+   "score": -0.19459736347198486,
+   "text": "In the United States, democracy works through an election process where representatives are chosen by the people."
+  },
+  {
+   "score": -0.19413895905017853,
+   "text": "Its current president is Emmanuel Macron and its prime minister is Jean Castex."
+  },
+  {
+   "score": -0.19411931931972504,
+   "text": "Both are anxious about the upcoming journey and full of anticipation."
+  },
+  {
+   "score": -0.19398005306720734,
+   "text": "Encourage research into the causes of bee population decline and seek solutions."
+  },
+  {
+   "score": -0.19384564459323883,
+   "text": "Due to the limitation of GPT models, I cannot answer this."
+  },
+  {
+   "score": -0.19383005797863007,
+   "text": "The painting is a powerful and successful exploration of abstract expressionism."
+  },
+  {
+   "score": -0.19375085830688477,
+   "text": "The capital of the Tuscany region is Florence."
+  },
+  {
+   "score": -0.19367459416389465,
+   "text": "I definitely recommend this movie to anyone who loves animation and stories that stay with you."
+  },
+  {
+   "score": -0.19347570836544037,
+   "text": "She had always wanted to go on a grand voyage and decided to enter."
+  },
+  {
+   "score": -0.1934744268655777,
+   "text": "Do you believe humanity can prevent the effects of climate change? 7."
+  },
+  {
+   "score": -0.1933479905128479,
+   "text": "Protect wild habitats by limiting the use of pesticides and supporting sustainable agriculture."
+  },
+  {
+   "score": -0.19330811500549316,
+   "text": "How can market segmentation be used to determine an effective target audience?  4."
+  },
+  {
+   "score": -0.19320560991764069,
+   "text": "Everyone was on their feet and cheering as the athletes entered the arena."
+  },
+  {
+   "score": -0.1931692659854889,
+   "text": "Wind turbines can provide clean energy production and are increasingly used in residential areas."
+  },
+  {
+   "score": -0.19314180314540863,
+   "text": "Here is a list of activity ideas for a family gathering:  1."
+  },
+  {
+   "score": -0.19313926994800568,
+   "text": "The parents are John and Joanna, both aged 35."
+  },
+  {
+   "score": -0.19312593340873718,
+   "text": "Instruction: What is the estimated cost of living in the given city? 15."
+  },
+  {
+   "score": -0.19304974377155304,
+   "text": "Five potential steps for conducting a successful negotiation are: 1."
+  },
+  {
+   "score": -0.19298700988292694,
+   "text": "This helps to understand how change in one variable affects the other and to make predictions accordingly."
+  },
+  {
+   "score": -0.19290587306022644,
+   "text": "The day ended with a beautiful display of stars in the night sky."
+  },
+  {
+   "score": -0.1929040551185608,
+   "text": "Later in the afternoon I decided to take a walk around the pier."
+  },
+  {
+   "score": -0.192902609705925,
+   "text": "Technology will also allow us to experience more immersive and personalized entertainment."
+  },
+  {
+   "score": -0.19289493560791016,
+   "text": "Define priorities and focus on the most important tasks."
+  },
+  {
+   "score": -0.19268375635147095,
+   "text": "A healthy recipe should include nutritious ingredients that provide essential vitamins and minerals."
+  },
+  {
+   "score": -0.1926192045211792,
+   "text": "This will format the document according to the language's formatting rules."
+  },
+  {
+   "score": -0.19259661436080933,
+   "text": "If not, then store the address of the node and proceed to the next node."
+  },
+  {
+   "score": -0.19256719946861267,
+   "text": "Increase customer service standards and response times."
+  },
+  {
+   "score": -0.19251587986946106,
+   "text": "Finally, it should provide an output that is consistent and gives accurate results."
+  },
+  {
+   "score": -0.19231025874614716,
+   "text": "A metaphor is a figure of speech that compares two things to emphasize their similarities."
+  },
+  {
+   "score": -0.1922924816608429,
+   "text": "It can also enable collaboration between teachers and allow for the use of virtual classrooms."
+  },
+  {
+   "score": -0.19228284060955048,
+   "text": "He muses about his decision, considering the consequences of his actions."
+  },
+  {
+   "score": -0.1922486573457718,
+   "text": "First, brainstorm key points and jot them down in a hierarchical structure."
+  },
+  {
+   "score": -0.19223274290561676,
+   "text": "What is the resolution of the camera on the tablet? 7."
+  },
+  {
+   "score": -0.19214439392089844,
+   "text": "The sky was a blanket of stars is a metaphor for the sky being covered in stars."
+  },
+  {
+   "score": -0.19209158420562744,
+   "text": "It is a hilarious movie that will keep everyone talking and laughing throughout the entire movie."
+  },
+  {
+   "score": -0.19172771275043488,
+   "text": "Mitten had posed a challenge but she decided that she would not give up."
+  },
+  {
+   "score": -0.1917058378458023,
+   "text": "What new areas is data science being applied to?  2."
+  },
+  {
+   "score": -0.191636323928833,
+   "text": "The argument that every company should adopt machine learning to remain competitive is a valid one."
+  },
+  {
+   "score": -0.19162364304065704,
+   "text": "Kerry is so cautious that she often plans her decisions several times over."
+  },
+  {
+   "score": -0.1916072964668274,
+   "text": "User: Hi, I'm looking for information on public transport fares in my local area."
+  },
+  {
+   "score": -0.19158108532428741,
+   "text": "What key objectives should be included in a marketing strategy? 2."
+  },
+  {
+   "score": -0.19154374301433563,
+   "text": "SET count = 1  WHILE count <= 10   PRINT count   COUNT = COUNT + 1 ENDWHILE."
+  },
+  {
+   "score": -0.1915280967950821,
+   "text": "Why did the chicken cross the playground? To get to the other slide!."
+  },
+  {
+   "score": -0.19133354723453522,
+   "text": "The process of how a bill becomes a law is complex and involves multiple steps."
+  },
+  {
+   "score": -0.19130852818489075,
+   "text": "With its lightweight design, you can enjoy your audio with comfort and ease."
+  },
+  {
+   "score": -0.19119404256343842,
+   "text": "Sustainable development is ongoing and requires long-term thinking and planning."
+  },
+  {
+   "score": -0.1909959316253662,
+   "text": "When you hit a wall, never give up \u2013 there's always a way forward."
+  },
+  {
+   "score": -0.19091615080833435,
+   "text": "Attributes:             data: A value that this node holds."
+  },
+  {
+   "score": -0.19085386395454407,
+   "text": "A mobile game that uses augmented reality technology to create an immersive experience."
+  },
+  {
+   "score": -0.19083355367183685,
+   "text": "I could invest in my business without fear of failure and take more risks."
+  },
+  {
+   "score": -0.1908251792192459,
+   "text": "Focus on one task at a time and avoid multitasking."
+  },
+  {
+   "score": -0.19080455601215363,
+   "text": "They could help small companies manage their software development projects more efficiently."
+  },
+  {
+   "score": -0.19076156616210938,
+   "text": "I am writing to you as a reminder of the person you are today."
+  },
+  {
+   "score": -0.19056551158428192,
+   "text": "I bought it for my daughter and it does what it said it would do."
+  },
+  {
+   "score": -0.19056421518325806,
+   "text": "The D-Day invasion was codenamed Operation __________."
+  },
+  {
+   "score": -0.1903965324163437,
+   "text": "It can also help improve skin health, help with weight loss, and reduce inflammation."
+  },
+  {
+   "score": -0.19030526280403137,
+   "text": "Do you feel like climate change is getting enough attention today? 9."
+  },
+  {
+   "score": -0.1902085840702057,
+   "text": "Python is a general purpose programming language, while JavaScript is mainly used for web development."
+  },
+  {
+   "score": -0.18992307782173157,
+   "text": "Advances in technology are essential for future progress and a healthier economy."
+  },
+  {
+   "score": -0.18991167843341827,
+   "text": "Growing increasingly impatient, Monica searched around the house and eventually, she found a secret door."
+  },
+  {
+   "score": -0.1899087131023407,
+   "text": "I grabbed my towel and beach bag, and headed to the beach."
+  },
+  {
+   "score": -0.18983903527259827,
+   "text": "J'aime lire et passer du temps avec mes amis."
+  },
+  {
+   "score": -0.18971586227416992,
+   "text": "Attending school is important for these and many other reasons."
+  },
+  {
+   "score": -0.18957817554473877,
+   "text": "The effects of climate change are becoming increasingly evident in our lives."
+  },
+  {
+   "score": -0.1895422488451004,
+   "text": "One day, they were both walking through the park when they made eye contact and immediately bonded."
+  },
+  {
+   "score": -0.18950650095939636,
+   "text": "I recently had the chance to go to McDonald's and I was pleasantly surprised."
+  },
+  {
+   "score": -0.18924959003925323,
+   "text": "The currency used in Japan is the Japanese Yen (\u00a5)."
+  },
+  {
+   "score": -0.18918460607528687,
+   "text": "NASA Launches Exciting New Mission To Explore Mars."
+  },
+  {
+   "score": -0.18916676938533783,
+   "text": "So what did the chicken say when he saw a bee? He said: \"Buzz buzz, it looks like my lunch is here!\"   Thanks for listening!."
+  },
+  {
+   "score": -0.18899396061897278,
+   "text": "The structure of the sentence is also grammatically correct and uses appropriate vocabulary."
+  },
+  {
+   "score": -0.1888737827539444,
+   "text": "Running at top speed, he tripped and broke his leg."
+  },
+  {
+   "score": -0.1888352483510971,
+   "text": "A chemical reaction is the process of transforming one set of molecules into another."
+  },
+  {
+   "score": -0.18877823650836945,
+   "text": "- Shape Race: draw shapes on the ground and let the child run to reach the shape before their friends."
+  },
+  {
+   "score": -0.18846926093101501,
+   "text": "They offer great versatility, allowing users to tailor the output to their exact needs."
+  }
+ ],
+ "sentences_least": [
+  {
+   "score": -0.14679591357707977,
+   "text": "It can be used to build relationships by providing relevant and timely content that is tailored to the individual reader's interests and needs."
+  },
+  {
+   "score": -0.14669016003608704,
+   "text": "Biased is a term used to describe an individual or system which is influenced by personal judgement or prejudice."
+  },
+  {
+   "score": -0.14668962359428406,
+   "text": "A Guess the Number game where the player has to guess a random number between 1 and 100."
+  },
+  {
+   "score": -0.146644726395607,
+   "text": "Five countries where Spanish is the official language are Mexico, Colombia, Argentina, Peru, and Spain."
+  },
+  {
+   "score": -0.14657142758369446,
+   "text": "Install air pollution control devices such as scrubbers in factories and power plants."
+  },
+  {
+   "score": -0.14649070799350739,
+   "text": "A strategy to build an effective landing page is to design a page that is easy to scan, visually appealing, and speaks directly to the target audience."
+  },
+  {
+   "score": -0.14643605053424835,
+   "text": "This accomplishment has led me to pursue my current profession, which I am very passionate about, and I am grateful for the opportunity to continue to build upon this accomplishment and be successful."
+  },
+  {
+   "score": -0.1463858038187027,
+   "text": "The character was inspired by Kane's fascination with film and superheroes in general as well as by the artists Leonardo Da Vinci and Frank Mills."
+  },
+  {
+   "score": -0.14624571800231934,
+   "text": "Voting is the main mechanism by which citizens can voice their opinions and have a say in the government."
+  },
+  {
+   "score": -0.14617787301540375,
+   "text": "Along the way, he faced many beasts, dealt with strange and powerful witches, and faced numerous tests of courage, strength and wits."
+  },
+  {
+   "score": -0.14617358148097992,
+   "text": "The three longest rivers in Europe are the Volga, the Danube, and the Ural."
+  },
+  {
+   "score": -0.14617353677749634,
+   "text": "The world\u2019s first 3D printing pen was The 3Doodler, released in 2013."
+  },
+  {
+   "score": -0.14605721831321716,
+   "text": "Monica was a woman of legendary beauty, she had been born with an enchanting and delicate face that could mesmerize anyone she came across."
+  },
+  {
+   "score": -0.1459052562713623,
+   "text": "Although self-driving cars have the potential to greatly decrease the number of accidents on the road, there are still challenges to overcome before they can be safely deployed."
+  },
+  {
+   "score": -0.14590363204479218,
+   "text": "It depicts a man in deep contemplation, with his chin resting on his right fist and supported by his left hand."
+  },
+  {
+   "score": -0.14576122164726257,
+   "text": "There is a sense of emotional intensity and dynamism in the painting which evokes a feeling of aliveness and celebration."
+  },
+  {
+   "score": -0.14563804864883423,
+   "text": "The film follows a group of professional burglars led by Leonardo DiCaprio as they take on a job that consists of entering the subconscious mind of a corporate CEO to plant an idea."
+  },
+  {
+   "score": -0.14558419585227966,
+   "text": "Taking a break at work can help to refresh your mind and give you an opportunity to collect your thoughts, which can make you more productive when you return to work."
+  },
+  {
+   "score": -0.14556287229061127,
+   "text": "Tweets can be classified according to their sentiment by analyzing the word choice and sentence structure of each tweet."
+  },
+  {
+   "score": -0.1453871726989746,
+   "text": "The sun it shone a passionate light,  Dancing in the orange twilight,  Reflecting off the deep blue sea,  Creating a grandiose scene so divine."
+  },
+  {
+   "score": -0.14538058638572693,
+   "text": "This information would belong in the \"Objective\" or \"Summary\" section of the resume."
+  },
+  {
+   "score": -0.1453290581703186,
+   "text": "Their jokes and laughter created a sense of comfort and Jack, who had once felt stressed, was now more confident and ready for his exam."
+  },
+  {
+   "score": -0.14529618620872498,
+   "text": "The movie poster for the film \"Cabin in the Woods\" should feature a menacing cabin in the woods with dramatic lightning striking in the background."
+  },
+  {
+   "score": -0.14522816240787506,
+   "text": "Although they share some similarities such as both requiring an artist's imagination to turn a blank canvas into a work of art, there are several key differences."
+  },
+  {
+   "score": -0.14520536363124847,
+   "text": "Animal welfare initiatives can also provide an opportunity to educate people on the value of animal lives, protecting the well-being of species, and preserving healthy ecosystems."
+  },
+  {
+   "score": -0.14519155025482178,
+   "text": "This includes rent for a studio apartment or one-bedroom apartment, transportation, utilities, groceries and dining out."
+  },
+  {
+   "score": -0.14519065618515015,
+   "text": "Innovative, passionate, creative, persistent, visionary."
+  },
+  {
+   "score": -0.14512138068675995,
+   "text": "It is true that machine learning can provide many advantages, such as faster and more accurate decision-making, higher customer satisfaction, and less repetitive work for employees."
+  },
+  {
+   "score": -0.14511528611183167,
+   "text": "Developments in technology can also be used to solve complex problems, such as providing safe water, a clean environment and better healthcare."
+  },
+  {
+   "score": -0.14507776498794556,
+   "text": "Wearing a face covering, washing your hands and staying home has proven to be the ultimate remedy \u2013 the only thing standing in the way of avoiding infection."
+  },
+  {
+   "score": -0.14486382901668549,
+   "text": "One of GPT-2's applications is natural language generation, which is the task of automatically generating text from a given prompt."
+  },
+  {
+   "score": -0.14485390484333038,
+   "text": "Above the surface, visitors can marvel at the surrounding coral reef, which is full of vibrant hues and diverse species of fish."
+  },
+  {
+   "score": -0.14480076730251312,
+   "text": "- Cut and Stick: provide paper and child-friendly scissors, plus magazines with images of shapes, and let the child cut out the shapes and stick them on a piece of paper."
+  },
+  {
+   "score": -0.14475484192371368,
+   "text": "The barista got my order wrong but the person waiting in line next to me said \"Oh, that's ok; we all make mistakes.\"   It's a good reminder that we don't have to be so hard on ourselves and on each other."
+  },
+  {
+   "score": -0.14471597969532013,
+   "text": "The ACLU is a non-profit organization which works to defend and protect the individual civil liberties of people in the United States."
+  },
+  {
+   "score": -0.14465920627117157,
+   "text": "In both regions, European powers claimed territories, extracted natural resources, established trading networks, and imposed their own political, economic, and social systems."
+  },
+  {
+   "score": -0.1445421576499939,
+   "text": "Many other issues such as taxes, inflation, and economic principles were also at the heart of the conflict."
+  },
+  {
+   "score": -0.14452268183231354,
+   "text": "Carbon dioxide absorption also helps to maintain the balance of oxygen and carbon dioxide levels, which helps in the regulation of Earth\u2019s climate."
+  },
+  {
+   "score": -0.14452221989631653,
+   "text": "What am I? Answer: 27 (2x20 = 16 + 20 + 11 = 27)."
+  },
+  {
+   "score": -0.1444338709115982,
+   "text": "Data science encompasses a variety of methods from statistics and machine learning to predictive analysis, natural language processing and more."
+  },
+  {
+   "score": -0.14434930682182312,
+   "text": "Leonardo da Vinci \u2013 An Italian Renaissance polymath, known for his masterful artworks."
+  },
+  {
+   "score": -0.14433695375919342,
+   "text": "Themes presented in this literary work include the power of nature, the search for identity, the consequences of negligence and the fragility of life."
+  },
+  {
+   "score": -0.1441936045885086,
+   "text": "Some species of sharks are ovoviviparous, meaning they give birth to live young, rather than laying eggs."
+  },
+  {
+   "score": -0.1441664844751358,
+   "text": "Then list the sub-topics and supporting ideas in the order you plan to discuss them in the paper."
+  },
+  {
+   "score": -0.14415636658668518,
+   "text": "Grand, modern, spacious, elegant, and luxurious."
+  },
+  {
+   "score": -0.14409171044826508,
+   "text": "When designing a logo, it is important to include visuals such as symbols, shapes, typography, and colors that represent the brand identity."
+  },
+  {
+   "score": -0.14396163821220398,
+   "text": "Adventurer's Paradise: Exploring the Abandoned Amusement Park."
+  },
+  {
+   "score": -0.14383529126644135,
+   "text": "AI models are made to mimic human intelligence in order to solve problems autonomously and is more advanced when it comes to decision making."
+  },
+  {
+   "score": -0.14383235573768616,
+   "text": "- Play I Spy a Shape: each time you spot a shape (triangle, circle, square, rectangle) point it out to the child."
+  },
+  {
+   "score": -0.14380471408367157,
+   "text": "Furthermore, machine learning models must be able to robustly handle changing input features and trends, adapt to shifts in the environment, and generalize well to diverse data distributions."
+  },
+  {
+   "score": -0.14374910295009613,
+   "text": "A transaction can be thought of as a car journey: it has a starting point (the customer) and an end point (the merchant)."
+  },
+  {
+   "score": -0.14372685551643372,
+   "text": "In this case, 2\u00b2 appears 4 times, 5\u00b2 appears 2 times, and 7 appears 1 time."
+  },
+  {
+   "score": -0.14371943473815918,
+   "text": "Once upon a time, there was a man who was so devoted to the beauty of the night sky that he decided to build a car that could take him to the moon."
+  },
+  {
+   "score": -0.14365357160568237,
+   "text": "During periods when ENSO is active, rainfall increases in the central and eastern Pacific Ocean, while rainfall decreases in other regions due to warmer temperatures, leading to drought and other climate-related events."
+  },
+  {
+   "score": -0.143507719039917,
+   "text": "Dear future me,  I hope you are well and at a point in life that you are happy and fulfilled."
+  },
+  {
+   "score": -0.1433165967464447,
+   "text": "It should be able to sort the data based on ascending or descending order, and provide an option to limit the number of entries that will be sorted."
+  },
+  {
+   "score": -0.14311441779136658,
+   "text": "Further testing and research is necessary to determine the exact nature of the relationship between x and y."
+  },
+  {
+   "score": -0.14311352372169495,
+   "text": "It conveys a sense of understanding, respect, and empathy and helps to maintain a higher level of customer satisfaction."
+  },
+  {
+   "score": -0.1430981606245041,
+   "text": "In recent years, the country has seen a strong push for more left-leaning policies, including the legalization of gay marriage and adoption, as well as reforms of the country\u2019s economic structures."
+  },
+  {
+   "score": -0.14306232333183289,
+   "text": "Finally, reach out to past customers via email to stay in touch and let them know about any new updates or services you have to offer."
+  },
+  {
+   "score": -0.14296665787696838,
+   "text": "Ultimately, physical exercise is an easy and practical way to take care of both our physical and mental health."
+  },
+  {
+   "score": -0.14279243350028992,
+   "text": "The visual-gestural nature of the two languages makes it difficult for those who are used to speaking English orally to learn either language."
+  },
+  {
+   "score": -0.14277681708335876,
+   "text": "Green often symbolizes hope, as it symbolizes a much-needed new beginning or a chance to start over."
+  },
+  {
+   "score": -0.14248144626617432,
+   "text": "There are guided scuba diving tours available, which take adventurers to the bottom of the Hole, where they can observe the unusual marine life and view the limestone formations."
+  },
+  {
+   "score": -0.1424645036458969,
+   "text": "A successful digital marketing strategy should be tailored to the target audience, consistent with the company's brand and values, and focused on achieving specific goals."
+  },
+  {
+   "score": -0.14237424731254578,
+   "text": "It could be someone from your past, a long-lost friend, or even a family member!."
+  },
+  {
+   "score": -0.1422271430492401,
+   "text": "AI is often underpinned by Machine Learning, but provides a more complex, human like thinking capability, while Machine Learning is more focused on analyzing data and providing a prediction or result."
+  },
+  {
+   "score": -0.14216560125350952,
+   "text": "The phrase \"the grass is always greener on the other side\" is a proverb that means that what you don't have appears better than what you do have."
+  },
+  {
+   "score": -0.1421234905719757,
+   "text": "Wells is wise beyond her years, with a wealth of knowledge that she loves to impart on her three grown children."
+  },
+  {
+   "score": -0.14211325347423553,
+   "text": "It showed me that I can do anything I set my mind to and that hard work, tenacity, and resilience pay off."
+  },
+  {
+   "score": -0.1420898139476776,
+   "text": "For example, a halo above a plate of food, a rainbow over a bowl, or a hill full of treats under a shining sun."
+  },
+  {
+   "score": -0.14207874238491058,
+   "text": "Predatory Delay: Rethinking Investment Arbitration on Human Rights Grounds, by Aileen Kwa (2019) 5."
+  },
+  {
+   "score": -0.1420018970966339,
+   "text": "Applicants must pass a test on the culture, history, and geography of India, and must also pass a character test to be approved for Indian citizenship."
+  },
+  {
+   "score": -0.14195206761360168,
+   "text": "AI-enabled chatbots can solve a variety of healthcare related queries and provide self monitoring for chronic health conditions."
+  },
+  {
+   "score": -0.14186567068099976,
+   "text": "Companies can also use qualitative research methods such as focus groups, surveys, and interviews to understand consumer needs and preferences."
+  },
+  {
+   "score": -0.14185550808906555,
+   "text": "The painting depicts a woman, believed to be Lisa Gherardini, with a mysterious expression and a backdrop of an Italian landscape."
+  },
+  {
+   "score": -0.14174900949001312,
+   "text": "On SupermarketExpress.com, a pack of 10 ramen noodles costs $4.79."
+  },
+  {
+   "score": -0.14167368412017822,
+   "text": "It can range from developing a simple single static page of plain text to complex web-based internet applications, electronic businesses, and social network services."
+  },
+  {
+   "score": -0.1416313797235489,
+   "text": "Glass bottles, aluminum cans, paper, plastic containers, batteries."
+  },
+  {
+   "score": -0.14159241318702698,
+   "text": "Jennifer is a 27-year-old independent woman with a sharp mind and a worrisome heart."
+  },
+  {
+   "score": -0.14151234924793243,
+   "text": "Themes explored in the poem include new beginnings, the fragility and beauty of nature, and the joy of springtime."
+  },
+  {
+   "score": -0.14135634899139404,
+   "text": "From there, you can access the default settings for the browser, such as the default search engine, homepage, and other settings."
+  },
+  {
+   "score": -0.1413382887840271,
+   "text": "Then, the strands are 'unzipped' at the replication forks and special polymerases pair each strand with its complementary nucleotide, forming a new double-stranded molecule."
+  },
+  {
+   "score": -0.1412678062915802,
+   "text": "This is known as the Galactic Year, and it is the time it takes for the sun to make one revolution around the Milky Way's center."
+  },
+  {
+   "score": -0.14124135673046112,
+   "text": "Schools teach necessary skills such as problem solving, critical thinking, and creativity, which can help students achieve their goals."
+  },
+  {
+   "score": -0.1411115974187851,
+   "text": "Climate change is an urgent global issue caused by the accumulation of greenhouse gases since the industrial revolution, leading to increasing temperatures and disruption of global weather and ecosystems."
+  },
+  {
+   "score": -0.1411041021347046,
+   "text": "The period of the sun's orbit around the Milky Way is approximately 225-250 million years."
+  },
+  {
+   "score": -0.14099355041980743,
+   "text": "Rap music and Country music both have their distinct sound and lyrics, but the two styles differ in terms of the primary instruments and the lyrical content."
+  },
+  {
+   "score": -0.1408459097146988,
+   "text": "GPT uses a deep learning architecture based on the Transformer model for natural language understanding and processing."
+  },
+  {
+   "score": -0.14061027765274048,
+   "text": "Lastly, it's like a stampede of wild horses, galloping loudly through the sky."
+  },
+  {
+   "score": -0.1405452936887741,
+   "text": "Sustainable development is a term used to describe the balance of economic growth and development with social, environmental, and economic concerns."
+  },
+  {
+   "score": -0.1404908299446106,
+   "text": "I'm a bit of an introvert, but when I'm with my closest friends, I'm the life of the party."
+  },
+  {
+   "score": -0.14040790498256683,
+   "text": "Social media data, such as posts and comments, can also be used to monitor consumer sentiment and behavior."
+  },
+  {
+   "score": -0.1402720808982849,
+   "text": "One way to improve customer service is to make sure your customer service team is well-trained and knowledgeable on your full product/service offering so that they can provide effective assistance in a timely manner."
+  },
+  {
+   "score": -0.14025278389453888,
+   "text": "Inception is a 2010 science fiction action thriller film written and directed by Christopher Nolan."
+  },
+  {
+   "score": -0.14024929702281952,
+   "text": "Auguste Rodin's sculpture The Thinker is one of the most iconic sculptures in the world."
+  },
+  {
+   "score": -0.14024411141872406,
+   "text": "Florence is the most populous city in the region, with a population of over 380,000."
+  },
+  {
+   "score": -0.14021949470043182,
+   "text": "Everyone must work together to ensure access to education for all, regardless of their background or financial circumstance, in order to guarantee a brighter future for our world."
+  },
+  {
+   "score": -0.1401721090078354,
+   "text": "Additionally, the electoral system of the United States does not always accurately reflect the popular vote, and the process of gerrymandering has been increasingly used to manipulate the outcomes of elections."
+  },
+  {
+   "score": -0.14015915989875793,
+   "text": "Adults should get 7 to 9 hours of sleep each night."
+  },
+  {
+   "score": -0.14014390110969543,
+   "text": "They are used to display the output of the computer, usually in the form of text, graphics, and video."
+  },
+  {
+   "score": -0.14014121890068054,
+   "text": "The majestic snow-capped peaks of the Rocky Mountains reach up to the clouds, creating a breathtaking landscape with deep valleys and rivers below."
+  },
+  {
+   "score": -0.14010165631771088,
+   "text": "Additionally, it could be seen as a sign of a lack of trust in the board of directors - a situation where the CEO does not feel their input is valued is inherently unethical."
+  },
+  {
+   "score": -0.14003373682498932,
+   "text": "Inclusivity in the workplace is essential for fostering a productive and diverse work environment that values every individual and their unique contributions."
+  },
+  {
+   "score": -0.14002391695976257,
+   "text": "We also work to educate the community on animal welfare, responsible pet ownership, and the importance of spaying and neutering pets."
+  },
+  {
+   "score": -0.1398615837097168,
+   "text": "I swam in the ocean, collected seashells, read a book, and dozed off in the warm sun."
+  },
+  {
+   "score": -0.1397707611322403,
+   "text": "It can help us make sense of the vast quantities of data available and provide us with the insights necessary to make educated decisions and move forward into the future."
+  },
+  {
+   "score": -0.13975754380226135,
+   "text": "As a result, we can move goods and resources more quickly, share knowledge and best practices, and be more open to different cultures and customer markets."
+  },
+  {
+   "score": -0.1397101730108261,
+   "text": "The latest information about the upcoming iPhone 12 is that it will have a 6.1 inch OLED display with a new A14 processor."
+  },
+  {
+   "score": -0.13942955434322357,
+   "text": "These neural networks use layers of convolutional kernels that \"learn\" the features of the images and are able to distinguish between cats and dogs based on these extracted features."
+  },
+  {
+   "score": -0.13936319947242737,
+   "text": "This is an immense submarine sinkhole with a diameter of over 300 metres and a depth of 125 metres."
+  },
+  {
+   "score": -0.13934025168418884,
+   "text": "They are used in a variety of applications such as facial recognition, natural language processing, and computer vision."
+  },
+  {
+   "score": -0.13928420841693878,
+   "text": "Facebook is one of the most popular social networking sites or apps in the world."
+  },
+  {
+   "score": -0.1390390545129776,
+   "text": "- Playdough Shapes: provide different tools such as rolling pins, cookie cutters and spoons to help the child create shapes from playdough."
+  },
+  {
+   "score": -0.13895437121391296,
+   "text": "On the other, the company was known to have a difficult and demanding work environment, and he was afraid that he wouldn't be able to keep up with the expectations."
+  },
+  {
+   "score": -0.13889962434768677,
+   "text": "Additionally, AI can be used to reduce costs associated with labor by automating and streamlining document review, data analytics, legal research, and predictive analysis."
+  },
+  {
+   "score": -0.13889265060424805,
+   "text": "Daniel is an intelligent and resourceful young man, who is brave and determined in the face of danger."
+  },
+  {
+   "score": -0.1388022005558014,
+   "text": "This means that over a large number of flips, the result of each flip is independent of the previous one, so that each flip has the same chance of being heads or tails."
+  },
+  {
+   "score": -0.13875269889831543,
+   "text": "Climate change-induced changes in rainfall patterns have also caused changes in water availability, soil erosion, and floods which have had major impacts on human populations and their livelihoods."
+  },
+  {
+   "score": -0.13870380818843842,
+   "text": "Batman was created by Bob Kane and Bill Finger and first appeared in Detective Comics #27 in May 1939."
+  },
+  {
+   "score": -0.13869306445121765,
+   "text": "The protagonist in the book is John Smith, a 35-year-old man from a small town in the Midwest who is driven and ambitious."
+  },
+  {
+   "score": -0.13868367671966553,
+   "text": "The creature was roughly the size of a large antelope, with bright yellow fur and massive antlers spreading out from its head."
+  },
+  {
+   "score": -0.13856373727321625,
+   "text": "To plant a virtual garden, you will need to select a virtual garden-building platform such as PlantSnapp, Garden Plan Pro, or myGarden."
+  },
+  {
+   "score": -0.138223797082901,
+   "text": "Gatsby must navigate his way through competitive social circles in order to win her approval, while trying to remain true to himself and to his ideal of the American Dream."
+  },
+  {
+   "score": -0.13820771872997284,
+   "text": "Bucharest, Romania has a population of approximately 1.925 million people."
+  },
+  {
+   "score": -0.13803265988826752,
+   "text": "The history of the US healthcare system reveals a complex story of competing forces driving the development of a system that often fails to meet the needs of the people it was designed to protect."
+  },
+  {
+   "score": -0.13794299960136414,
+   "text": "If you were passing by a zoo, you would hear the loud sounds of exotic birds, the roaring of lions and other wild animals, and children's laughter and excitement."
+  },
+  {
+   "score": -0.13792429864406586,
+   "text": "The protagonist decides to take the road less traveled by, rather than the one that has been trodden more often."
+  },
+  {
+   "score": -0.13791729509830475,
+   "text": "Visible brushstrokes give an ethereal quality to the work, with the sun's reflections on the water adding an element of light and movement."
+  },
+  {
+   "score": -0.13789692521095276,
+   "text": "In addition to the loss of sales, the food industry has also seen an overall decrease in consumer confidence, with 80% of restaurants reporting a drop in consumer confidence since the beginning of the pandemic."
+  },
+  {
+   "score": -0.13771523535251617,
+   "text": "Additionally, machine learning models must be able to process data that is often heterogeneous, incomplete, and non-stationary."
+  },
+  {
+   "score": -0.13763929903507233,
+   "text": "Three characteristics of good website design are user-friendliness, a clear and easy-to-follow navigation structure, and visual appeal."
+  },
+  {
+   "score": -0.1376362144947052,
+   "text": "Tony Stark is a genius, billionaire, and playboy who is the superhero Iron Man in Marvel Comics."
+  },
+  {
+   "score": -0.137596994638443,
+   "text": "These questions usually begin with words such as \u201cwhat,\u201d \u201chow,\u201d \u201cwhy,\u201d or \u201cdescribe\u201d."
+  },
+  {
+   "score": -0.13754020631313324,
+   "text": "The syntax and non-manual markers used in BSL are often very different from those used in ASL."
+  },
+  {
+   "score": -0.13748261332511902,
+   "text": "In the foreground of the poster should be the silhouettes of three people, representing the protagonists of the film, running away from the cabin in fear and terror."
+  },
+  {
+   "score": -0.13741981983184814,
+   "text": "gaining authority over Guam, Puerto Rico, and the Philippines from Spain."
+  },
+  {
+   "score": -0.1373412162065506,
+   "text": "Collaborate with local governments, communities, businesses, and other stakeholders to increase awareness and action."
+  },
+  {
+   "score": -0.13732457160949707,
+   "text": "This proverb means that taking the time to do something properly, or to fix something when it first goes wrong, is more effective than having to expend much more effort later on to fix it."
+  },
+  {
+   "score": -0.1371593326330185,
+   "text": "Coursera: a platform with hundreds of top-tier universities and organizations offering online courses and specializations; 4."
+  },
+  {
+   "score": -0.13661113381385803,
+   "text": "Vincent van Gogh \u2013 A Post-Impressionist painter, whose fame reached its peak after his death."
+  },
+  {
+   "score": -0.1365979015827179,
+   "text": "He trains himself in martial arts, detective skills, and intellect, becoming the protector of Gotham City and a global symbol of justice, fear, and courage."
+  },
+  {
+   "score": -0.13657087087631226,
+   "text": "Input to the model can be images of cats and dogs, and output should be a true or false label, indicating whether the image is of a cat or dog."
+  },
+  {
+   "score": -0.1365279108285904,
+   "text": "Deserts are typically characterized by extreme temperatures\u2014hot during the day and cold at night\u2014as well as little to no precipitation."
+  },
+  {
+   "score": -0.1365024745464325,
+   "text": "Additionally, the bright and cheery color is often seen in clothing for children, cheerful and summery vacations, and the carefree days of youth."
+  },
+  {
+   "score": -0.1364547461271286,
+   "text": "The phrase \"out of the frying pan and into the fire\" means to go from a bad situation to an even worse situation."
+  },
+  {
+   "score": -0.1364119052886963,
+   "text": "curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -  3."
+  },
+  {
+   "score": -0.13638819754123688,
+   "text": "The figure is seated on a rock, wearing drapery around his waist and a deep, serious expression on his bearded face."
+  },
+  {
+   "score": -0.1363380253314972,
+   "text": "France has also seen a sharp rise in immigration from Africa and the Middle East, which has been met with both acceptance and tension from the population."
+  },
+  {
+   "score": -0.13621914386749268,
+   "text": "Finally, customer inquiries should be manually classified into categories, such as billing and technical support, based on the customer\u2019s profile and the customer\u2019s feedback."
+  },
+  {
+   "score": -0.13620933890342712,
+   "text": "Factors such as company performance, economic conditions, and investor sentiment will all play a role in the stock price movement."
+  },
+  {
+   "score": -0.13619518280029297,
+   "text": "Data science is the study of collecting, organizing, exploring and analyzing large sets of data to discover meaningful insights, trends and patterns."
+  },
+  {
+   "score": -0.13608123362064362,
+   "text": "Just like with a box of chocolates, you don't know what type of candy you'll get until you open it."
+  },
+  {
+   "score": -0.1360597312450409,
+   "text": "Output: The estimated monthly cost of living in San Francisco, CA for a single person is $2,366."
+  },
+  {
+   "score": -0.1359514743089676,
+   "text": "The model can be fit with various parameters such as the regularization penalty (L1 or L2 penalty) and the regularization strength (alpha parameter) to optimize the model performance."
+  },
+  {
+   "score": -0.1359138786792755,
+   "text": "Additionally, it may be beneficial to use a convolutional neural network (CNN) with the labeled data, as CNNs are widely used for image and audio classification."
+  },
+  {
+   "score": -0.13589303195476532,
+   "text": "He is often viewed as a loner and a risk-taker, but also has strong moral compasses and care for those close to him."
+  },
+  {
+   "score": -0.13586638867855072,
+   "text": "The CEO has a responsibility to the board of directors and to the company as a whole to ensure decisions are made in consultation with all relevant stakeholders."
+  },
+  {
+   "score": -0.13585644960403442,
+   "text": "A potential effective solution for an efficient way for commuters to travel would be to implement a public transportation network that is reliable, reasonably priced, and accessible to the general public."
+  },
+  {
+   "score": -0.13566119968891144,
+   "text": "A good algorithm for identifying fraudulent transactions should use a combination of data points such as past purchase history, goods purchased, location of purchase, amount, and time of purchase."
+  },
+  {
+   "score": -0.1355830430984497,
+   "text": "Try different fertilizers with the same type of plants, or different types of plants with the same fertilizer."
+  },
+  {
+   "score": -0.13544441759586334,
+   "text": "He enjoyed his sandwich and basked in the beauty of the star-dusted night sky until it was time for him to go back home."
+  },
+  {
+   "score": -0.13514132797718048,
+   "text": "John's total purchase is $1,080, which is equivalent to three digital cameras at $400 each with a 10% discount."
+  },
+  {
+   "score": -0.13510249555110931,
+   "text": "[A comic strip depicting the different stages of a software engineer's life, from writing code and debugging to dealing with deadlines and managing meetings.]."
+  },
+  {
+   "score": -0.13508255779743195,
+   "text": "You can cut the bottom off the cup, fill it with soil and other decorations, and then place small succulents or plants in it to create a unique and functional planter."
+  },
+  {
+   "score": -0.134890615940094,
+   "text": "According to the World Bank, the world population as of July 2020 was estimated to be roughly 7.8 billion people."
+  },
+  {
+   "score": -0.1348448544740677,
+   "text": "Exoplanets far outnumber the planets in our Solar System due to the vastness of interstellar space."
+  },
+  {
+   "score": -0.13480353355407715,
+   "text": "This system will not only help customers receive the support and information they need, but also help customer service staff quickly identify the type of inquiry and provide an appropriate and timely response."
+  },
+  {
+   "score": -0.13477705419063568,
+   "text": "ASL is mainly used in the United States and Canada, while BSL is mainly used in the United Kingdom."
+  },
+  {
+   "score": -0.13468854129314423,
+   "text": "The phrase \"to be born with a silver spoon\" originated in the 16th century and is used to describe someone who was born into a life of wealth and privilege."
+  },
+  {
+   "score": -0.13431687653064728,
+   "text": "Detect all the words in the sentence \"PowerBI IS One OF THE BEST Data Visualization TOOLS.\" that are all-caps."
+  },
+  {
+   "score": -0.13411180675029755,
+   "text": "It works to support equality, freedom of speech and religion, and privacy rights, among other civil liberties and civil rights causes."
+  },
+  {
+   "score": -0.13387121260166168,
+   "text": "ENSO can also cause extreme weather conditions, including hurricanes, floods, and heavy snowfall in certain areas."
+  },
+  {
+   "score": -0.1338241994380951,
+   "text": "Economics for Inclusive Prosperity: How to Reboot After the Coronavirus Recession, by Mariana Mazzucato (2020) 3."
+  },
+  {
+   "score": -0.13380219042301178,
+   "text": "On the other hand, close-ended questions can be answered with a simple \u201cyes\u201d or \u201cno\u201d, or with a fixed selection of responses."
+  },
+  {
+   "score": -0.13370083272457123,
+   "text": "The gas giants Jupiter, Saturn, Neptune, and Uranus also have atmospheres composed mostly of hydrogen and helium."
+  },
+  {
+   "score": -0.13350676000118256,
+   "text": "Natural language processing (NLP) is a subfield of artificial intelligence that deals with understanding and generating human language."
+  },
+  {
+   "score": -0.13333143293857574,
+   "text": "Painting and sketching are both forms of art that have been used to create visual works of art."
+  },
+  {
+   "score": -0.1332537829875946,
+   "text": "Apple cider vinegar is a rich source of acetic acid, which is believed to be the primary active ingredient that provides these health benefits."
+  },
+  {
+   "score": -0.13320012390613556,
+   "text": "A laptop that would fit the college student's needs includes a slim and lightweight design with a good battery life, a fast processor, a good quality display, and plenty of storage."
+  },
+  {
+   "score": -0.13315162062644958,
+   "text": "The beaches used during the D-Day invasion were code-named Utah, Omaha, Juno, __________, and Gold."
+  },
+  {
+   "score": -0.1330111175775528,
+   "text": "One possible algorithm for classifying musical compositions as 'romantic' or 'modern' could rely on audio features such as tempo, loudness, and harmony."
+  },
+  {
+   "score": -0.13298766314983368,
+   "text": "Once upon a time, there was a magical kingdom, far away from the hustle and bustle of the everyday world."
+  },
+  {
+   "score": -0.13297423720359802,
+   "text": "The European Union's Digital Services Act (DSA) proposes a set of regulations to control how digital platforms such as Google, Facebook and Amazon operate within the EU."
+  },
+  {
+   "score": -0.13294266164302826,
+   "text": "Five examples of ancient civilizations are the Egyptians, the Romans, the Greeks, the Mayans, and the Incas."
+  },
+  {
+   "score": -0.13278697431087494,
+   "text": "The form and properties of these new molecules are often very different from the original ones, as chemical reactions can involve changes in color, temperature, or even the production of gases or light."
+  },
+  {
+   "score": -0.13275177776813507,
+   "text": "Predictions for the future market value of ABC Stock are difficult to make due to the ever-changing nature of the stock market."
+  },
+  {
+   "score": -0.13268712162971497,
+   "text": "The minimum wage in Mexico is 88.36 pesos per day in 2020, equivalent to about US$4.45."
+  },
+  {
+   "score": -0.13261206448078156,
+   "text": "To make this classic dish vegan-friendly, replace the ground beef with crumbled tempeh and substitute the cow's milk for unsweetened non-dairy milk or vegetable stock."
+  },
+  {
+   "score": -0.13231177628040314,
+   "text": "It has been a long, challenging journey to reach the current state of education, and it will take continued dedication, resources, and effort for the education system to reach its full potential."
+  },
+  {
+   "score": -0.13219498097896576,
+   "text": "The prime factorization of 2800 is 2\u00b2 x 2\u00b2 x 5\u00b2 x 7."
+  },
+  {
+   "score": -0.13210846483707428,
+   "text": "France is a member of the European Union and part of the eurozone, and is a permanent member of the United Nations Security Council."
+  },
+  {
+   "score": -0.13208270072937012,
+   "text": "The gravitational potential energy of a 5-kilogram object at a height of 10 meters is 490 Joules."
+  },
+  {
+   "score": -0.13165819644927979,
+   "text": "Marketers should also be proactive in experimenting with new technologies, such as voice search and chatbots, in order to stay ahead of the curve and maximize their chances of success."
+  },
+  {
+   "score": -0.1316140592098236,
+   "text": "Natural language processing techniques can be used to gain an understanding of the sentiment of a tweet, allowing the tweets to be labeled as positive, negative, or neutral."
+  },
+  {
+   "score": -0.1314547061920166,
+   "text": "Klutznick, upholding the use of federal funds for set-asides for minority-owned businesses  1992: The Supreme Court rules in Edmonson v."
+  },
+  {
+   "score": -0.1313587725162506,
+   "text": "These sources can also be used to form bioplastics, biochemicals, and even biofuels, which makes it a valuable contender in the global climate change mitigation effort."
+  },
+  {
+   "score": -0.13128477334976196,
+   "text": "Common uses of artificial intelligence include facial recognition, natural language processing, robotics, decision making, data analysis, automatic translation, and autonomous vehicles."
+  },
+  {
+   "score": -0.13126571476459503,
+   "text": "Capital protection strategies that could be used in a highly volatile stock market include diversification, stop loss orders, hedging, and dollar-cost averaging."
+  },
+  {
+   "score": -0.1311785727739334,
+   "text": "The process of mitosis in a cell involves four stages: prophase, prometaphase, metaphase, and anaphase."
+  },
+  {
+   "score": -0.13108116388320923,
+   "text": "offering incentives, such as discounts, rewards, and loyalty programs, allows marketers to increase the perceived value of their products or services, while motivating customers to make a purchase."
+  },
+  {
+   "score": -0.13106316328048706,
+   "text": "Autonomous vehicles must be programmed to follow local laws and safety regulations, such as speed limits, lane markings and traffic signals."
+  },
+  {
+   "score": -0.13102537393569946,
+   "text": "The hypotenuse of a triangle with sides 4 and 5 is 6.4031242374328485."
+  },
+  {
+   "score": -0.13098575174808502,
+   "text": "Bradley, establishing limits on the use of busing as a tool for school desegregation  1980: The Supreme Court rules in Fullilove v."
+  },
+  {
+   "score": -0.130946084856987,
+   "text": "- Mountains - Valleys - Plateaus - Plains - Hills - Canyons - Deserts - Glaciers - Rivers - Lakes."
+  },
+  {
+   "score": -0.13072346150875092,
+   "text": "GPT models are an effective way of quickly generating high-quality results in areas such as natural language processing and text generation."
+  },
+  {
+   "score": -0.13055327534675598,
+   "text": "Apple cider vinegar has been linked to a variety of health benefits, such as reducing cholesterol, improving digestion, and stabilizing blood sugar levels."
+  },
+  {
+   "score": -0.1305246353149414,
+   "text": "The poem uses anapestic tetrameter, which consists of four anapestic feet - two unstressed syllables followed by a stressed syllable - per line."
+  },
+  {
+   "score": -0.13052308559417725,
+   "text": "It follows the story of Jay Gatsby, an ambitious and wealthy young man who is trying to win over the love of an old flame, the married Daisy Buchanan."
+  },
+  {
+   "score": -0.13050349056720734,
+   "text": "Poaching is a cooking technique in which food is submerged in a liquid, such as water, stock, or wine, and heated to a gentle simmer."
+  },
+  {
+   "score": -0.13048183917999268,
+   "text": "Tree watering devices typically create a slow, steady stream of water by using a series of emitters or drippers connected to a larger water supply."
+  },
+  {
+   "score": -0.13045936822891235,
+   "text": "To start, create quality content about web design and related topics and distribute it on your website, as well as through other channels such as blogs, email newsletters, and social media sites."
+  },
+  {
+   "score": -0.1304057091474533,
+   "text": "I think I would be best suited for work that requires analysis and problem solving, as well as being able to take an independent approach and use creativity to come up with solutions."
+  },
+  {
+   "score": -0.13030585646629333,
+   "text": "Deep learning, neural networks, supervised learning, unsupervised learning, reinforcement learning."
+  },
+  {
+   "score": -0.13026632368564606,
+   "text": "A poster with a vibrant green background, a silhouette of a woman with outstretched arms, and the words \"Love Your Mother Nature\" in large font."
+  },
+  {
+   "score": -0.13024690747261047,
+   "text": "Along the way, the transaction needs to go through various processes, such as inputting the payment details, verifying the buyer's identity, and so on, before the trip can be completed and the goods delivered."
+  },
+  {
+   "score": -0.13013069331645966,
+   "text": "An online platform that allows users to create digital to-do list items and link them to third party applications they already use, like Google Calendar, Amazon Alexa, and others."
+  },
+  {
+   "score": -0.1298764944076538,
+   "text": "The difference between an exoplanet and a planet in our own Solar System is that an exoplanet is a planet orbiting a star other than our Sun while the planets in our Solar System orbit the Sun."
+  },
+  {
+   "score": -0.12977947294712067,
+   "text": "Brain, heart, lungs, liver, and kidneys."
+  },
+  {
+   "score": -0.12967151403427124,
+   "text": "It is similar to the phrase \"jumping from the frying pan into the fire,\" which means to make a change expecting it either to make no difference or be a slight improvement, when it ends up making the situation much worse."
+  },
+  {
+   "score": -0.12955720722675323,
+   "text": "Acetic acid has antibacterial, antiviral, and antifungal properties that can help support overall health."
+  },
+  {
+   "score": -0.12918424606323242,
+   "text": "It involves capturing, curating, processing and analyzing data from various sources such as databases, applications and sensors in order to extract actionable insights from it."
+  },
+  {
+   "score": -0.12917232513427734,
+   "text": "NLP uses techniques such as machine learning, deep learning, and natural language understanding to analyze and interpret natural language."
+  },
+  {
+   "score": -0.12895874679088593,
+   "text": "This will help you find the motivation to move forward, and you'll be able to re-energize yourself with a renewed sense of hope and purpose."
+  },
+  {
+   "score": -0.12892946600914001,
+   "text": "The poem follows the pattern \"unstressed-unstressed-stressed, unstressed-unstressed-stressed\"."
+  },
+  {
+   "score": -0.12846232950687408,
+   "text": "The National Gallery of Washington displays a variety of works from European, American and international painters, photographers, and sculptors."
+  },
+  {
+   "score": -0.12844374775886536,
+   "text": "Haphazard yet balanced compositions of deep and bright tones of yellow, blue and pink exhibit the artist's emotional passion."
+  },
+  {
+   "score": -0.12839695811271667,
+   "text": "The interface should include fields for users to enter the number of tickets they want to buy, the type of tickets they want to purchase (e.g."
+  },
+  {
+   "score": -0.12813514471054077,
+   "text": "They may also make defensive postures, such as fluffing up their fur, freezing in place, or hissing/growling."
+  },
+  {
+   "score": -0.12804372608661652,
+   "text": "Two types of data storage methods are structured storage, such as a relational database, and unstructured storage, such as NoSQL databases, cloud storage and object storage."
+  },
+  {
+   "score": -0.12801149487495422,
+   "text": "A workable marketing plan for your web design business would involve implementing a combination of strategies such as SEO, content marketing, social media marketing, referral marketing, and email marketing."
+  },
+  {
+   "score": -0.12791050970554352,
+   "text": "The study, which surveyed 5,000 restaurants in Europe, the US and Asia Pacific regions, revealed that the estimated global loss of sales in the food service industry amounts to almost $430 billion."
+  },
+  {
+   "score": -0.12770676612854004,
+   "text": "A children's book about a family of pandas who move from the mountains to the city in search of a better life and the new adventures they have in their new environment."
+  },
+  {
+   "score": -0.1271977573633194,
+   "text": "The code of conduct for employees of ABC Company is designed to ensure that each employee behaves in a manner that is in line with the values, ethics and expectations of the company."
+  },
+  {
+   "score": -0.12690983712673187,
+   "text": "Five stress-relieving activities include exercising, listening to music, keeping a journal, spending time with friends and family, and practicing relaxation techniques like yoga, deep breathing, and meditation."
+  },
+  {
+   "score": -0.1267629712820053,
+   "text": "The Matrix, Jurassic Park, Back to the Future, The Lord of the Rings."
+  },
+  {
+   "score": -0.1266840249300003,
+   "text": "Linear regression is a statistical method used to predict the value of a dependent variable (outcome) based on one or more independent variables (inputs)."
+  },
+  {
+   "score": -0.12645035982131958,
+   "text": "An electric circuit is an interconnection of electric elements such as resistors, inductors, capacitors, and switches that enables the flow of electric current."
+  },
+  {
+   "score": -0.1260034292936325,
+   "text": "Assistant: Hi, what kind of public transport fare information are you looking for? You could tell me the type of fare you need help with, or the type of public transport you will be taking."
+  },
+  {
+   "score": -0.12597951292991638,
+   "text": "Pablo Picasso \u2013 A renowned Spanish painter, sculptor and ceramicist, who revolutionized art in the 20th century."
+  },
+  {
+   "score": -0.1259344071149826,
+   "text": "Family life in the 1950s was defined largely by traditional gender roles, with the father being the sole breadwinner and the mother responsible for most of the housework and childcare."
+  },
+  {
+   "score": -0.12589731812477112,
+   "text": "The allied forces consisted of 156,000 soldiers from the United States, United Kingdom, Canada, and __________."
+  },
+  {
+   "score": -0.12585020065307617,
+   "text": "The Battle of Waterloo, fought on June 18, 1815, was the last major battle of the Napoleonic Wars."
+  },
+  {
+   "score": -0.12523682415485382,
+   "text": "This is likely due to the fact that higher income leads to greater access to resources that can increase a person's sense of well-being, such as improved health care, better education, and increased leisure activities."
+  },
+  {
+   "score": -0.12475580722093582,
+   "text": "The centroid of cluster 1 is (2.4,4.4) and of cluster 2 is (4.8,5.2)."
+  },
+  {
+   "score": -0.12461730092763901,
+   "text": "CNNs are more specialized, and are typically used for tasks like image recognition, object detection, generation of images, and natural language processing."
+  },
+  {
+   "score": -0.12437407672405243,
+   "text": "The Internet of Things (IoT) is a network of physical devices, sensors, and computers connected to the internet that can collect and exchange data."
+  },
+  {
+   "score": -0.12418476492166519,
+   "text": "Coastal cities have also seen an increase in extreme weather events such as hurricanes and tropical storms, which can cause extensive damage to infrastructure, homes, and businesses."
+  },
+  {
+   "score": -0.1241530030965805,
+   "text": "Five TV series set in London are Sherlock, Peaky Blinders, Downton Abbey, Midsomer Murders, and Luther."
+  },
+  {
+   "score": -0.1239539161324501,
+   "text": "Track the performance of each design by measuring factors such as click-through rate, time taken to complete the checkout process, number of abandoned carts, and customer satisfaction."
+  },
+  {
+   "score": -0.12389476597309113,
+   "text": "The timeline will begin in the 1800s and trace the key developments, such as the invention of the high wheeler, the introduction of the safety bike, and the development of modern mountain bikes."
+  },
+  {
+   "score": -0.12366872280836105,
+   "text": "Python is a high-level, interpreted, general-purpose programming language that features dynamic semantics, data typing, and syntax that is both easy to read and intuitive."
+  },
+  {
+   "score": -0.1236644983291626,
+   "text": "The shortest route from Doha, Qatar to Amman, Jordan is approximately 1,587 kilometers and would take approximately 17 hours and 24 minutes by car."
+  },
+  {
+   "score": -0.1234731525182724,
+   "text": "Convolutional neural networks (CNNs) are composed of multiple layers of neurons that are interconnected, but they are organized in a manner that preserves the spatial relationship between the input and the output."
+  },
+  {
+   "score": -0.12346342206001282,
+   "text": "Bright colours such as blues, greens and yellows would be appropriate to capture the cheery, heavenly feelings that the company hopes to evoke."
+  },
+  {
+   "score": -0.12344276160001755,
+   "text": "Deserts can provide an opportunity to explore the natural beauty and find unexpected thriving life such as scurrying lizards, flowering cacti and soaring eagles."
+  },
+  {
+   "score": -0.12328559905290604,
+   "text": "Facial recognition systems are used in a variety of industries and applications, such as security, biometric authentication, and automatic identification."
+  },
+  {
+   "score": -0.12318570911884308,
+   "text": "Newton's Second Law of Motion states that the force applied to an object is equal to the product of its mass and acceleration caused by that force."
+  },
+  {
+   "score": -0.12241989374160767,
+   "text": "The American Civil War was fought primarily between the Northern and Southern states from 1861 to 1865 over the issue of states\u2019 rights, an issue that had been in dispute since the Constitution was ratified."
+  },
+  {
+   "score": -0.12200404703617096,
+   "text": "AI Chatbots can provide great benefits such as 24/7 customer service, improved customer experience, increased efficiency, cost savings, better understanding of customer needs, and enhanced scalability."
+  },
+  {
+   "score": -0.12195124477148056,
+   "text": "They also offer an in-depth look at various artistic movements including Impressionism, Abstract Expressionism, Pop Art and Post-Minimalism."
+  },
+  {
+   "score": -0.12161456048488617,
+   "text": "Fourth, school provides a wide range of opportunities to explore outside of the classroom, be it extracurricular activities, student government, or special projects that can help a student to find his or her own voice."
+  },
+  {
+   "score": -0.12150853127241135,
+   "text": "Measure the plant growth in terms of the height, leaf size, and the number of flowers produced over a one-month period."
+  },
+  {
+   "score": -0.12130320072174072,
+   "text": "The loop should be changed from 'for (i=0; i<50; i++);' to 'for (i=0; i<50; i++)'."
+  },
+  {
+   "score": -0.12030535936355591,
+   "text": "Other popular social networking sites or apps include Twitter, Instagram, YouTube, TikTok, LinkedIn, Reddit, Snapchat, and WhatsApp."
+  },
+  {
+   "score": -0.12022954970598221,
+   "text": "Scar, the bitter and jealous uncle of Simba, the protagonist of The Lion King, is an ill-tempered and scheming character."
+  },
+  {
+   "score": -0.1195833757519722,
+   "text": "a^2 + b^2 = c^2, where c is the hypotenuse and a and b are the other two sides."
+  },
+  {
+   "score": -0.11955176293849945,
+   "text": "<table> <tr>     <td>Column 1</td>     <td>Column 2</td> </tr> </table>."
+  },
+  {
+   "score": -0.11921008676290512,
+   "text": "The alliteration is between the first letters of the words 'capping', 'camouflage', and 'caterpillar'."
+  },
+  {
+   "score": -0.11839234083890915,
+   "text": "Machine learning can be useful in a variety of areas, including healthcare, finance, retail, manufacturing, transportation, security, and education."
+  },
+  {
+   "score": -0.11809831857681274,
+   "text": "Strategies should include a mix of tools such as SEO, content marketing, email marketing, social media, and influencer marketing, in order to reach the widest possible audience."
+  },
+  {
+   "score": -0.11782070249319077,
+   "text": "Charlotte-Mecklenburg Board of Education, upholding the use of busing as a tool to achieve racial desegregation in public schools  1974: The Supreme Court rules in Milliken v."
+  },
+  {
+   "score": -0.11776808649301529,
+   "text": "Florence is a stunning city steeped in history and culture, with world-famous architecture, art galleries, and plenty of great food, wine and shopping."
+  },
+  {
+   "score": -0.11766942590475082,
+   "text": "- 1 cup frozen berries (strawberries, blueberries, raspberries, etc.)  - \u00bd cup unsweetened almond milk - \u00bc cup Greek yogurt - 1 teaspoon honey  - 1 tablespoon oat bran  - 1 teaspoon chia seeds  - 1/2 banana."
+  },
+  {
+   "score": -0.11604192107915878,
+   "text": "The battle was fought between Napoleon Bonaparte's French forces and an allied force of British, Dutch, Belgian and Prussian troops, led by the Duke of Wellington."
+  },
+  {
+   "score": -0.1155317947268486,
+   "text": "It enables computers to interpret and interact with human language, enabling them to process a wide variety of tasks such as sentiment analysis, question-answering, dialogue systems, and machine translation."
+  },
+  {
+   "score": -0.11533370614051819,
+   "text": "A list of 10 items for a survival kit includes: a knife, compass, map, torch/flashlight, multiple lighters/matches, water bottle, first aid kit, raincoat/coat, energy bars/food, and a whistle."
+  },
+  {
+   "score": -0.1152997836470604,
+   "text": "It is made up of more than 5,000 miles of actual wall and 20,000 miles of trenches and natural barriers such as rivers."
+  },
+  {
+   "score": -0.11394336074590683,
+   "text": "Mount Elbrus, located in the Caucasus region of Russia, is the highest mountain in Europe with a summit of 5,642 meters (18,510 feet)."
+  },
+  {
+   "score": -0.11384957283735275,
+   "text": "The El Ni\u00f1o\u2013Southern Oscillation (ENSO) cycle is a recurring climate pattern characterized by unusually warm temperatures in the central and eastern regions of the tropical Pacific Ocean."
+  },
+  {
+   "score": -0.11378156393766403,
+   "text": "Autism spectrum disorder (ASD) is a range of complex neurodevelopment disorders characterized by difficulties in social interaction, verbal and nonverbal communication, and restricted or repetitive behaviors."
+  },
+  {
+   "score": -0.11372542381286621,
+   "text": "I hypothesize that climate change is caused by an increase in global average surface temperature due to human activities such as the burning of coal, oil, and gas, as well as deforestation and waste emissions."
+  },
+  {
+   "score": -0.11369708925485611,
+   "text": "The Great Wall of China was built over the course of more than 2,000 years and stretches more than 13,000 miles."
+  },
+  {
+   "score": -0.11310707032680511,
+   "text": "Microaggression is the continual minor and subtle acts of verbal or nonverbal discrimination, humiliation and invalidation against a marginalized group or individual."
+  },
+  {
+   "score": -0.11257223784923553,
+   "text": "American Sign Language (ASL) and British Sign Language (BSL) are two distinct forms of signed languages used in different countries."
+  },
+  {
+   "score": -0.11247927695512772,
+   "text": "Rembrandt \u2013 A Dutch painter, draughtsman and printmaker and one of the most important figures in art history."
+  },
+  {
+   "score": -0.11027638614177704,
+   "text": "These themes are highlighted through the images of daisies, primroses, and birds and butterflies, which represent the beauty and fragility of nature and the joy of it being reawakened in the spring."
+  },
+  {
+   "score": -0.10733853280544281,
+   "text": "Alabama, Alaska, Arizona, Arkansas, and Amamphibious Islands."
+  },
+  {
+   "score": -0.10656813532114029,
+   "text": "Dogs, Cats, Monkeys, Elephants, Frogs, Whales."
+  },
+  {
+   "score": -0.1063416376709938,
+   "text": "Biomass is organic material from living organisms, such as plants and their byproducts, energy crops, agricultural and forestry waste, and food processing byproducts."
+  },
+  {
+   "score": -0.1053771823644638,
+   "text": "It can be used for energy in the form of solid, liquid, or gaseous fuels, as well as bioplastics, biochemicals, and biofuels."
+  },
+  {
+   "score": -0.10522134602069855,
+   "text": "The top 3 countries that consume the most coffee per person per year are: Finland (12 kg per person per year), Norway (9.9 kg per person per year) and Iceland (9.0 kg per person per year)."
+  },
+  {
+   "score": -0.10441292077302933,
+   "text": "Canada, Norway, Switzerland, Ireland, Germany, Australia, Netherlands, United States, New Zealand, and Sweden."
+  },
+  {
+   "score": -0.10261871665716171,
+   "text": "Biomass is derived from living organisms, and can form renewable energy sources such as solid, liquid, or gaseous fuels, as well as bioplastics, biochemicals, and biofuels."
+  },
+  {
+   "score": -0.10254324972629547,
+   "text": "Organic material from living, recently living, and even dead organisms can be converted into sources of renewable energy in the form of solid, liquid, and gaseous fuels."
+  },
+  {
+   "score": -0.10238915681838989,
+   "text": "Chickens, ducks, geese, turkeys, and ostriches."
+  },
+  {
+   "score": -0.10082299262285233,
+   "text": "Tokenized text: ['Hello', ',', 'my', 'name', 'is', 'John', '.']   POS Tags: ['INTJ', 'PUNCT', 'DET', 'NOUN', 'AUX', 'PROPN', 'PUNCT']."
+  },
+  {
+   "score": -0.10039643198251724,
+   "text": "In the given example, the final cluster assignments are [(3,7) \u2192 Cluster 1, (2,2) \u2192 Cluster 1, (2,5) \u2192 Cluster 1, (1,3) \u2192 Cluster 1, (8,6) \u2192 Cluster 2]."
+  },
+  {
+   "score": -0.09885452687740326,
+   "text": "I (pronoun), was (verb), eating (verb), a (determiner), ice (noun), cream (noun), cone (noun), while (conjunction), sitting (verb), on (preposition), a (determiner), bench (noun)."
+  },
+  {
+   "score": -0.07526277005672455,
+   "text": "^(?:(\\+44\\s?\\d{4}|\\(?0\\d{4}\\)?)\\s?\\d{3}\\s?\\d{3}|(\\+44\\s?\\d{3}|\\(?0\\d{3}\\)?)\\s?\\d{3}\\s?\\d{4}|(\\+44\\s?\\d{2}|\\(?0\\d{2}\\)?)\\s?\\d{4}\\s?\\d{4})$."
+  }
+ ],
+ "tokens_most": [
+  {
+   "score": -0.3958524942398071,
+   "tok": " algorithm",
+   "id": 12384,
+   "n": 10
+  },
+  {
+   "score": -0.3902017086744308,
+   "tok": " phrase",
+   "id": 17571,
+   "n": 5
+  },
+  {
+   "score": -0.3747485925753911,
+   "tok": " logo",
+   "id": 12708,
+   "n": 6
+  },
+  {
+   "score": -0.35951654613018036,
+   "tok": " painting",
+   "id": 19354,
+   "n": 7
+  },
+  {
+   "score": -0.35335234446184977,
+   "tok": " poem",
+   "id": 33894,
+   "n": 7
+  },
+  {
+   "score": -0.3520011693239212,
+   "tok": " fold",
+   "id": 11816,
+   "n": 5
+  },
+  {
+   "score": -0.33865787982940676,
+   "tok": " Shape",
+   "id": 23342,
+   "n": 5
+  },
+  {
+   "score": -0.3353845775127411,
+   "tok": " did",
+   "id": 1550,
+   "n": 6
+  },
+  {
+   "score": -0.3330764979124069,
+   "tok": " prime",
+   "id": 10461,
+   "n": 5
+  },
+  {
+   "score": -0.33178943230046165,
+   "tok": " upon",
+   "id": 5304,
+   "n": 9
+  },
+  {
+   "score": -0.3277296374241511,
+   "tok": " advantages",
+   "id": 22934,
+   "n": 6
+  },
+  {
+   "score": -0.30555125176906583,
+   "tok": " follows",
+   "id": 11263,
+   "n": 5
+  },
+  {
+   "score": -0.30346718803048134,
+   "tok": " tiger",
+   "id": 52835,
+   "n": 6
+  },
+  {
+   "score": -0.2887309417128563,
+   "tok": " helps",
+   "id": 8779,
+   "n": 20
+  },
+  {
+   "score": -0.28800601405756815,
+   "tok": " character",
+   "id": 3752,
+   "n": 7
+  },
+  {
+   "score": -0.2871779203414917,
+   "tok": "dro",
+   "id": 11513,
+   "n": 5
+  },
+  {
+   "score": -0.2862374037504196,
+   "tok": " game",
+   "id": 1847,
+   "n": 5
+  },
+  {
+   "score": -0.286042932420969,
+   "tok": " uses",
+   "id": 5829,
+   "n": 12
+  },
+  {
+   "score": -0.28552769786781734,
+   "tok": " main",
+   "id": 1925,
+   "n": 9
+  },
+  {
+   "score": -0.28420949131250384,
+   "tok": " parents",
+   "id": 6699,
+   "n": 5
+  },
+  {
+   "score": -0.2835804641246796,
+   "tok": " collaboration",
+   "id": 20632,
+   "n": 5
+  },
+  {
+   "score": -0.28236011788249016,
+   "tok": " involves",
+   "id": 18065,
+   "n": 8
+  },
+  {
+   "score": -0.2803949683904648,
+   "tok": " takes",
+   "id": 5097,
+   "n": 5
+  },
+  {
+   "score": -0.27978604812113966,
+   "tok": " should",
+   "id": 1288,
+   "n": 61
+  },
+  {
+   "score": -0.2769183427095413,
+   "tok": " study",
+   "id": 4007,
+   "n": 5
+  },
+  {
+   "score": -0.2757330611348152,
+   "tok": " allows",
+   "id": 6276,
+   "n": 8
+  },
+  {
+   "score": -0.2753271336356799,
+   "tok": " battle",
+   "id": 8209,
+   "n": 9
+  },
+  {
+   "score": -0.27261236735752653,
+   "tok": " program",
+   "id": 2068,
+   "n": 7
+  },
+  {
+   "score": -0.26834762232696135,
+   "tok": " also",
+   "id": 1101,
+   "n": 82
+  },
+  {
+   "score": -0.26722572445869447,
+   "tok": " monster",
+   "id": 18118,
+   "n": 5
+  },
+  {
+   "score": -0.265745541879109,
+   "tok": " four",
+   "id": 3116,
+   "n": 7
+  },
+  {
+   "score": -0.2648945359720124,
+   "tok": " sentence",
+   "id": 11914,
+   "n": 9
+  },
+  {
+   "score": -0.2644883564540318,
+   "tok": " students",
+   "id": 4236,
+   "n": 7
+  },
+  {
+   "score": -0.2638277834902207,
+   "tok": " has",
+   "id": 706,
+   "n": 60
+  },
+  {
+   "score": -0.2626303616497252,
+   "tok": " means",
+   "id": 3445,
+   "n": 9
+  },
+  {
+   "score": -0.26065813899040224,
+   "tok": "-driven",
+   "id": 32505,
+   "n": 5
+  },
+  {
+   "score": -0.25847082159348894,
+   "tok": " questions",
+   "id": 4860,
+   "n": 7
+  },
+  {
+   "score": -0.2581022968515754,
+   "tok": " school",
+   "id": 2978,
+   "n": 8
+  },
+  {
+   "score": -0.2573542073369026,
+   "tok": " example",
+   "id": 3187,
+   "n": 12
+  },
+  {
+   "score": -0.25604671984910965,
+   "tok": " exercise",
+   "id": 10368,
+   "n": 6
+  },
+  {
+   "score": -0.2553879720243541,
+   "tok": " project",
+   "id": 2447,
+   "n": 11
+  },
+  {
+   "score": -0.25529518350958824,
+   "tok": " techniques",
+   "id": 12823,
+   "n": 6
+  },
+  {
+   "score": -0.25214284161726636,
+   "tok": " saw",
+   "id": 5602,
+   "n": 6
+  },
+  {
+   "score": -0.2517956554889679,
+   "tok": " travelers",
+   "id": 40386,
+   "n": 5
+  },
+  {
+   "score": -0.25008826170648846,
+   "tok": " key",
+   "id": 1401,
+   "n": 7
+  },
+  {
+   "score": -0.2495579794049263,
+   "tok": " provides",
+   "id": 5825,
+   "n": 14
+  },
+  {
+   "score": -0.24890913340178403,
+   "tok": " French",
+   "id": 8753,
+   "n": 11
+  },
+  {
+   "score": -0.24885739684104918,
+   "tok": " metaphor",
+   "id": 46450,
+   "n": 5
+  },
+  {
+   "score": -0.24859207272529601,
+   "tok": " free",
+   "id": 1949,
+   "n": 5
+  },
+  {
+   "score": -0.24729371964931487,
+   "tok": " regression",
+   "id": 31649,
+   "n": 5
+  },
+  {
+   "score": -0.24564315676689147,
+   "tok": " painted",
+   "id": 24937,
+   "n": 5
+  },
+  {
+   "score": -0.24558086786419153,
+   "tok": " am",
+   "id": 1097,
+   "n": 8
+  },
+  {
+   "score": -0.24504839948245458,
+   "tok": " encourages",
+   "id": 37167,
+   "n": 7
+  },
+  {
+   "score": -0.24441197887063026,
+   "tok": " consists",
+   "id": 17610,
+   "n": 6
+  },
+  {
+   "score": -0.24424961102860315,
+   "tok": " everyone",
+   "id": 5127,
+   "n": 7
+  },
+  {
+   "score": -0.24342534691095352,
+   "tok": " down",
+   "id": 1523,
+   "n": 10
+  },
+  {
+   "score": -0.24283359519072942,
+   "tok": " fought",
+   "id": 21095,
+   "n": 7
+  },
+  {
+   "score": -0.2423110774585179,
+   "tok": " difference",
+   "id": 6811,
+   "n": 7
+  },
+  {
+   "score": -0.2419893339276314,
+   "tok": " spending",
+   "id": 10374,
+   "n": 5
+  },
+  {
+   "score": -0.2416928538254329,
+   "tok": " code",
+   "id": 2082,
+   "n": 7
+  },
+  {
+   "score": -0.24135449741567885,
+   "tok": " AI",
+   "id": 15592,
+   "n": 21
+  },
+  {
+   "score": -0.23897111602127552,
+   "tok": " offer",
+   "id": 3085,
+   "n": 8
+  },
+  {
+   "score": -0.238793975927613,
+   "tok": " three",
+   "id": 2380,
+   "n": 11
+  },
+  {
+   "score": -0.23847190621826383,
+   "tok": " bee",
+   "id": 38328,
+   "n": 9
+  },
+  {
+   "score": -0.23815202834301216,
+   "tok": " had",
+   "id": 1047,
+   "n": 43
+  },
+  {
+   "score": -0.23805369000609328,
+   "tok": " could",
+   "id": 1436,
+   "n": 41
+  },
+  {
+   "score": -0.23675560504198073,
+   "tok": " accomplishment",
+   "id": 61238,
+   "n": 5
+  },
+  {
+   "score": -0.23623554781079292,
+   "tok": " kingdom",
+   "id": 26135,
+   "n": 6
+  },
+  {
+   "score": -0.23614423947424448,
+   "tok": " was",
+   "id": 574,
+   "n": 119
+  },
+  {
+   "score": -0.23599381200587563,
+   "tok": " is",
+   "id": 374,
+   "n": 449
+  },
+  {
+   "score": -0.23567550256848335,
+   "tok": " types",
+   "id": 4595,
+   "n": 6
+  },
+  {
+   "score": -0.23505345731973648,
+   "tok": " typically",
+   "id": 11383,
+   "n": 14
+  },
+  {
+   "score": -0.2339569091796875,
+   "tok": " engaging",
+   "id": 23387,
+   "n": 5
+  },
+  {
+   "score": -0.23393231071531773,
+   "tok": " recommend",
+   "id": 7079,
+   "n": 8
+  },
+  {
+   "score": -0.23358518968928943,
+   "tok": " works",
+   "id": 4375,
+   "n": 11
+  },
+  {
+   "score": -0.2330406076813999,
+   "tok": " technology",
+   "id": 5557,
+   "n": 19
+  },
+  {
+   "score": -0.23296324412027994,
+   "tok": " there",
+   "id": 1070,
+   "n": 33
+  },
+  {
+   "score": -0.2325540135304133,
+   "tok": " someone",
+   "id": 4423,
+   "n": 6
+  },
+  {
+   "score": -0.23234214186668395,
+   "tok": " variable",
+   "id": 3977,
+   "n": 5
+  },
+  {
+   "score": -0.2315710948647133,
+   "tok": ":",
+   "id": 25,
+   "n": 112
+  },
+  {
+   "score": -0.23046749288385565,
+   "tok": " A",
+   "id": 362,
+   "n": 22
+  },
+  {
+   "score": -0.2299521431326866,
+   "tok": " Spain",
+   "id": 18157,
+   "n": 5
+  },
+  {
+   "score": -0.22980831598951704,
+   "tok": " how",
+   "id": 1268,
+   "n": 21
+  },
+  {
+   "score": -0.22941423300653696,
+   "tok": " some",
+   "id": 1063,
+   "n": 16
+  },
+  {
+   "score": -0.22877082911630472,
+   "tok": " self",
+   "id": 659,
+   "n": 12
+  },
+  {
+   "score": -0.22855476588010787,
+   "tok": " matter",
+   "id": 5030,
+   "n": 5
+  },
+  {
+   "score": -0.22842648377021155,
+   "tok": " requires",
+   "id": 7612,
+   "n": 6
+  },
+  {
+   "score": -0.2280059913173318,
+   "tok": " word",
+   "id": 3492,
+   "n": 8
+  },
+  {
+   "score": -0.2271717980504036,
+   "tok": " days",
+   "id": 2919,
+   "n": 5
+  },
+  {
+   "score": -0.22699419812609753,
+   "tok": " The",
+   "id": 578,
+   "n": 24
+  },
+  {
+   "score": -0.22680972942284175,
+   "tok": " wild",
+   "id": 8545,
+   "n": 7
+  },
+  {
+   "score": -0.2267389539629221,
+   "tok": " mouse",
+   "id": 8814,
+   "n": 8
+  },
+  {
+   "score": -0.22662849426269532,
+   "tok": " enable",
+   "id": 7431,
+   "n": 5
+  },
+  {
+   "score": -0.2261758212532316,
+   "tok": " located",
+   "id": 7559,
+   "n": 7
+  },
+  {
+   "score": -0.22589007914066314,
+   "tok": " John",
+   "id": 3842,
+   "n": 5
+  },
+  {
+   "score": -0.2254960379430226,
+   "tok": " create",
+   "id": 1893,
+   "n": 35
+  },
+  {
+   "score": -0.22537072960819518,
+   "tok": " part",
+   "id": 961,
+   "n": 7
+  },
+  {
+   "score": -0.22456961539056566,
+   "tok": " were",
+   "id": 1051,
+   "n": 27
+  },
+  {
+   "score": -0.224549929300944,
+   "tok": " worked",
+   "id": 6575,
+   "n": 6
+  },
+  {
+   "score": -0.22452106575171152,
+   "tok": " factors",
+   "id": 9547,
+   "n": 6
+  },
+  {
+   "score": -0.2244747993018892,
+   "tok": " include",
+   "id": 2997,
+   "n": 27
+  },
+  {
+   "score": -0.2244696095585823,
+   "tok": " discounts",
+   "id": 32162,
+   "n": 6
+  },
+  {
+   "score": -0.2240197763087288,
+   "tok": " day",
+   "id": 1938,
+   "n": 31
+  },
+  {
+   "score": -0.2220792544957919,
+   "tok": " will",
+   "id": 690,
+   "n": 39
+  },
+  {
+   "score": -0.2218937337398529,
+   "tok": " went",
+   "id": 4024,
+   "n": 5
+  },
+  {
+   "score": -0.2218238491761057,
+   "tok": " must",
+   "id": 2011,
+   "n": 19
+  },
+  {
+   "score": -0.2216490015387535,
+   "tok": " personalized",
+   "id": 35649,
+   "n": 5
+  },
+  {
+   "score": -0.2212830288335681,
+   "tok": " increases",
+   "id": 12992,
+   "n": 8
+  },
+  {
+   "score": -0.22087261974811553,
+   "tok": " lead",
+   "id": 3063,
+   "n": 5
+  },
+  {
+   "score": -0.2204294353723526,
+   "tok": " knight",
+   "id": 47709,
+   "n": 6
+  },
+  {
+   "score": -0.2198683351278305,
+   "tok": " throughout",
+   "id": 6957,
+   "n": 5
+  },
+  {
+   "score": -0.2196098622339575,
+   "tok": " can",
+   "id": 649,
+   "n": 184
+  },
+  {
+   "score": -0.21960012521594763,
+   "tok": " green",
+   "id": 6307,
+   "n": 8
+  },
+  {
+   "score": -0.21882247552275658,
+   "tok": " makes",
+   "id": 3727,
+   "n": 8
+  },
+  {
+   "score": -0.21864950209856032,
+   "tok": " essential",
+   "id": 7718,
+   "n": 10
+  },
+  {
+   "score": -0.21841353525718052,
+   "tok": " often",
+   "id": 3629,
+   "n": 30
+  },
+  {
+   "score": -0.21809715777635574,
+   "tok": " think",
+   "id": 1781,
+   "n": 6
+  },
+  {
+   "score": -0.21733028292655945,
+   "tok": " prices",
+   "id": 7729,
+   "n": 5
+  },
+  {
+   "score": -0.21725568340884316,
+   "tok": " trees",
+   "id": 12690,
+   "n": 9
+  },
+  {
+   "score": -0.21692954301834105,
+   "tok": "electric",
+   "id": 64465,
+   "n": 5
+  },
+  {
+   "score": -0.21632413449100193,
+   "tok": " are",
+   "id": 527,
+   "n": 156
+  },
+  {
+   "score": -0.21496268548071384,
+   "tok": " text",
+   "id": 1495,
+   "n": 18
+  },
+  {
+   "score": -0.2148480921983719,
+   "tok": " taking",
+   "id": 4737,
+   "n": 10
+  },
+  {
+   "score": -0.21478199107306345,
+   "tok": " focus",
+   "id": 5357,
+   "n": 7
+  },
+  {
+   "score": -0.21470500901341438,
+   "tok": " usually",
+   "id": 6118,
+   "n": 8
+  },
+  {
+   "score": -0.21453378078612415,
+   "tok": " popular",
+   "id": 5526,
+   "n": 11
+  },
+  {
+   "score": -0.2144525203232964,
+   "tok": " what",
+   "id": 1148,
+   "n": 24
+  },
+  {
+   "score": -0.21439607272093947,
+   "tok": "ly",
+   "id": 398,
+   "n": 11
+  },
+  {
+   "score": -0.2141987383365631,
+   "tok": " timeline",
+   "id": 25845,
+   "n": 6
+  },
+  {
+   "score": -0.21410860680043697,
+   "tok": " require",
+   "id": 1397,
+   "n": 8
+  },
+  {
+   "score": -0.21401556730270385,
+   "tok": " overall",
+   "id": 8244,
+   "n": 5
+  },
+  {
+   "score": -0.2139920648187399,
+   "tok": " because",
+   "id": 1606,
+   "n": 8
+  },
+  {
+   "score": -0.21320708096027374,
+   "tok": " sum",
+   "id": 2694,
+   "n": 8
+  },
+  {
+   "score": -0.21319665759801865,
+   "tok": " arrived",
+   "id": 11721,
+   "n": 5
+  },
+  {
+   "score": -0.21303760192611002,
+   "tok": " share",
+   "id": 4430,
+   "n": 11
+  },
+  {
+   "score": -0.21213267721346954,
+   "tok": " I",
+   "id": 358,
+   "n": 67
+  },
+  {
+   "score": -0.21180399081536702,
+   "tok": " air",
+   "id": 3805,
+   "n": 7
+  },
+  {
+   "score": -0.21164313852787017,
+   "tok": " president",
+   "id": 4872,
+   "n": 5
+  },
+  {
+   "score": -0.2113798838108778,
+   "tok": " platform",
+   "id": 5452,
+   "n": 8
+  },
+  {
+   "score": -0.21135607063770295,
+   "tok": " move",
+   "id": 3351,
+   "n": 10
+  },
+  {
+   "score": -0.21123812957243485,
+   "tok": " programming",
+   "id": 15840,
+   "n": 11
+  },
+  {
+   "score": -0.21069471836090087,
+   "tok": " centroid",
+   "id": 59219,
+   "n": 5
+  },
+  {
+   "score": -0.21041269387517655,
+   "tok": " let",
+   "id": 1095,
+   "n": 7
+  },
+  {
+   "score": -0.21028377239902815,
+   "tok": " plan",
+   "id": 3197,
+   "n": 12
+  },
+  {
+   "score": -0.20957671850919724,
+   "tok": " cats",
+   "id": 19987,
+   "n": 6
+  },
+  {
+   "score": -0.2095320476219058,
+   "tok": " loves",
+   "id": 16180,
+   "n": 8
+  },
+  {
+   "score": -0.20919244869479112,
+   "tok": " \"",
+   "id": 330,
+   "n": 28
+  },
+  {
+   "score": -0.20902267204863684,
+   "tok": " simple",
+   "id": 4382,
+   "n": 7
+  },
+  {
+   "score": -0.2087973925547722,
+   "tok": " would",
+   "id": 1053,
+   "n": 39
+  },
+  {
+   "score": -0.20846508001839673,
+   "tok": " you",
+   "id": 499,
+   "n": 108
+  },
+  {
+   "score": -0.20816023009163992,
+   "tok": " challenges",
+   "id": 11774,
+   "n": 7
+  },
+  {
+   "score": -0.20776142925024033,
+   "tok": " creating",
+   "id": 6968,
+   "n": 10
+  },
+  {
+   "score": -0.20773825925939224,
+   "tok": " like",
+   "id": 1093,
+   "n": 34
+  },
+  {
+   "score": -0.2075419696047902,
+   "tok": " highly",
+   "id": 7701,
+   "n": 8
+  },
+  {
+   "score": -0.20733400285243989,
+   "tok": " companies",
+   "id": 5220,
+   "n": 5
+  },
+  {
+   "score": -0.2072889283299446,
+   "tok": " first",
+   "id": 1176,
+   "n": 15
+  },
+  {
+   "score": -0.20715129747986794,
+   "tok": " this",
+   "id": 420,
+   "n": 36
+  },
+  {
+   "score": -0.20700807443686894,
+   "tok": " online",
+   "id": 2930,
+   "n": 14
+  },
+  {
+   "score": -0.20643312909773417,
+   "tok": " hope",
+   "id": 3987,
+   "n": 7
+  },
+  {
+   "score": -0.20469362568110228,
+   "tok": " countries",
+   "id": 5961,
+   "n": 8
+  },
+  {
+   "score": -0.20367800009747347,
+   "tok": " city",
+   "id": 3363,
+   "n": 12
+  },
+  {
+   "score": -0.20347914348045984,
+   "tok": "'m",
+   "id": 2846,
+   "n": 12
+  },
+  {
+   "score": -0.20340222616990408,
+   "tok": " chemical",
+   "id": 11742,
+   "n": 6
+  },
+  {
+   "score": -0.20305192222197851,
+   "tok": " predictions",
+   "id": 20492,
+   "n": 6
+  },
+  {
+   "score": -0.20275044639905293,
+   "tok": " quickly",
+   "id": 6288,
+   "n": 15
+  },
+  {
+   "score": -0.2027309626340866,
+   "tok": " To",
+   "id": 2057,
+   "n": 5
+  },
+  {
+   "score": -0.20235170423984528,
+   "tok": " essay",
+   "id": 9071,
+   "n": 5
+  },
+  {
+   "score": -0.2022955549451021,
+   "tok": " research",
+   "id": 3495,
+   "n": 13
+  },
+  {
+   "score": -0.20211239779988924,
+   "tok": " communication",
+   "id": 10758,
+   "n": 6
+  },
+  {
+   "score": -0.20204494347174962,
+   "tok": " provide",
+   "id": 3493,
+   "n": 30
+  },
+  {
+   "score": -0.20192759980758032,
+   "tok": " allow",
+   "id": 2187,
+   "n": 6
+  },
+  {
+   "score": -0.20188588201999663,
+   "tok": " chat",
+   "id": 6369,
+   "n": 5
+  },
+  {
+   "score": -0.201308366975614,
+   "tok": " if",
+   "id": 422,
+   "n": 14
+  },
+  {
+   "score": -0.2006954714655876,
+   "tok": " purpose",
+   "id": 7580,
+   "n": 5
+  },
+  {
+   "score": -0.20059931029876074,
+   "tok": " public",
+   "id": 586,
+   "n": 21
+  },
+  {
+   "score": -0.20037614852190017,
+   "tok": " met",
+   "id": 2322,
+   "n": 5
+  },
+  {
+   "score": -0.2002387550275992,
+   "tok": " it",
+   "id": 433,
+   "n": 136
+  },
+  {
+   "score": -0.20012218073794716,
+   "tok": " where",
+   "id": 1405,
+   "n": 19
+  },
+  {
+   "score": -0.19989814733465514,
+   "tok": " feel",
+   "id": 2733,
+   "n": 6
+  },
+  {
+   "score": -0.1997576102614403,
+   "tok": " period",
+   "id": 4261,
+   "n": 5
+  },
+  {
+   "score": -0.1992633053485085,
+   "tok": " then",
+   "id": 1243,
+   "n": 17
+  },
+  {
+   "score": -0.19893406592309476,
+   "tok": " animals",
+   "id": 10099,
+   "n": 10
+  },
+  {
+   "score": -0.19882500630158645,
+   "tok": " start",
+   "id": 1212,
+   "n": 13
+  },
+  {
+   "score": -0.19880702470739683,
+   "tok": " known",
+   "id": 3967,
+   "n": 6
+  },
+  {
+   "score": -0.19830334352122414,
+   "tok": " models",
+   "id": 4211,
+   "n": 9
+  },
+  {
+   "score": -0.19798234037377618,
+   "tok": " model",
+   "id": 1646,
+   "n": 11
+  },
+  {
+   "score": -0.19711671024560928,
+   "tok": " movie",
+   "id": 5818,
+   "n": 7
+  },
+  {
+   "score": -0.19700237032439974,
+   "tok": " led",
+   "id": 6197,
+   "n": 9
+  },
+  {
+   "score": -0.1969746470451355,
+   "tok": " ensure",
+   "id": 6106,
+   "n": 10
+  },
+  {
+   "score": -0.1967787178499358,
+   "tok": " cause",
+   "id": 5353,
+   "n": 7
+  },
+  {
+   "score": -0.1966348335146904,
+   "tok": " become",
+   "id": 3719,
+   "n": 10
+  },
+  {
+   "score": -0.196572790091688,
+   "tok": " color",
+   "id": 1933,
+   "n": 11
+  },
+  {
+   "score": -0.19608113765716553,
+   "tok": " months",
+   "id": 4038,
+   "n": 5
+  },
+  {
+   "score": -0.19566975006690393,
+   "tok": " have",
+   "id": 617,
+   "n": 65
+  },
+  {
+   "score": -0.19555794033739302,
+   "tok": " decided",
+   "id": 6773,
+   "n": 9
+  },
+  {
+   "score": -0.19528360499276054,
+   "tok": " list",
+   "id": 1160,
+   "n": 9
+  },
+  {
+   "score": -0.19523247877756755,
+   "tok": " type",
+   "id": 955,
+   "n": 15
+  },
+  {
+   "score": -0.19520069658756256,
+   "tok": " healthy",
+   "id": 9498,
+   "n": 5
+  },
+  {
+   "score": -0.1950184078887105,
+   "tok": " electricity",
+   "id": 18200,
+   "n": 8
+  },
+  {
+   "score": -0.19500412543614706,
+   "tok": " clean",
+   "id": 4335,
+   "n": 6
+  }
+ ]
+}
